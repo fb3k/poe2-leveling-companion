@@ -1,0 +1,176 @@
+{
+  "id": "interlude1",
+  "name": "Interlude 1: The Curse of Holten",
+  "short": "I1",
+  "order": 50,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "town",
+      "zone": "The Refuge",
+      "areaIds": [
+        "P1_Town"
+      ],
+      "kind": "town",
+      "note": "The Hooded One in Kingsmarch can send you to the Interludes in any order.",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to The Hooded One, Renly, Finn and Una"
+        }
+      ]
+    },
+    {
+      "id": "farmlands",
+      "zone": "Scorched Farmlands",
+      "areaIds": [
+        "P1_1"
+      ],
+      "level": 54,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "bosses",
+          "category": "mandatory",
+          "text": "Kill Isolde of the White Shroud and Heldra of the Black Pyre (Recruit the Ezomytes)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "tip",
+          "category": "boss",
+          "text": "One uses ice and the other fire. Check your cold and fire res."
+        }
+      ]
+    },
+    {
+      "id": "serle",
+      "zone": "Stones of Serle",
+      "areaIds": [
+        "P1_2"
+      ],
+      "level": 54,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "megaliths",
+          "category": "mandatory",
+          "text": "Activate the 6 Megaliths around the edge of the zone"
+        },
+        {
+          "id": "siora",
+          "category": "mandatory",
+          "text": "Kill Siora, Blade of the Mists at the Stone Circle",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "tip",
+          "category": "boss",
+          "text": "When she shrouds the arena, run to the glowing Megalith."
+        }
+      ]
+    },
+    {
+      "id": "blackwood",
+      "zone": "The Blackwood",
+      "areaIds": [
+        "P1_3"
+      ],
+      "level": 55,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Go on to Holten"
+        },
+        {
+          "id": "omens",
+          "category": "craft",
+          "text": "Omen Altars give random Omens for crafting. You have to explore the whole zone to find them."
+        }
+      ]
+    },
+    {
+      "id": "holten",
+      "zone": "Holten",
+      "areaIds": [
+        "P1_4"
+      ],
+      "level": 55,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Find the way to Wolvenhold and Holten Estate"
+        },
+        {
+          "id": "ferryman",
+          "category": "craft",
+          "text": "The Ferryman sells Greater Runes for gold, about 2,000 each, one-time stock",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "knights",
+          "category": "optional",
+          "text": "Sigbert of the Sullied Oath and Godwin of the Shattered Creed (Psalm of Blood)"
+        }
+      ]
+    },
+    {
+      "id": "wolvenhold",
+      "zone": "Wolvenhold",
+      "level": 56,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "oswin",
+          "category": "mandatory",
+          "text": "Kill Oswin, the Dread Warden and use the Warden's Ledger",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive",
+            "boss"
+          ]
+        }
+      ],
+      "verify": true
+    },
+    {
+      "id": "estate",
+      "zone": "Holten Estate",
+      "areaIds": [
+        "P1_6"
+      ],
+      "level": 56,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "bosses",
+          "category": "mandatory",
+          "text": "Kill Thane Wulfric and Lady Elyswyth",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "hooded",
+          "category": "quest",
+          "text": "Talk to The Hooded One to leave"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "id": "act1",
+  "name": "Act 1: Ogham",
+  "short": "A1",
+  "order": 10,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "riverbank",
+      "zone": "The Riverbank",
+      "areaIds": [
+        "G1_1"
+      ],
+      "level": 1,
+      "waypoint": false,
+      "items": [
+        {
+          "id": "miller",
+          "category": "mandatory",
+          "text": "Kill The Bloated Miller",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "chest-gem",
+          "category": "recommended",
+          "text": "Open the large chest partway through the zone: your first skill gem",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "path",
+          "category": "layout",
+          "text": "Linear zone. Follow the river path to the encampment."
+        }
+      ]
+    },
+    {
+      "id": "town1",
+      "zone": "Clearfell Encampment",
+      "areaIds": [
+        "G1_town"
+      ],
+      "kind": "town",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to Renly and Una, then head out to Clearfell"
+        }
+      ]
+    },
+    {
+      "id": "clearfell",
+      "zone": "Clearfell",
+      "areaIds": [
+        "G1_2"
+      ],
+      "level": 2,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "beira",
+          "category": "mandatory",
+          "text": "Kill Beira of the Rotten Pack, then use the Head of the Winter Wolf",
+          "reward": "+10% Cold Res",
+          "tags": [
+            "permanent",
+            "resist"
+          ]
+        },
+        {
+          "id": "stash",
+          "category": "recommended",
+          "text": "Abandoned Stash at the Mysterious Campsite (near a checkpoint)",
+          "reward": "Uncut Skill Gem",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The waypoint and Mud Burrow entrance are on one side. The Grelwood exit is usually toward the top right."
+        }
+      ]
+    },
+    {
+      "id": "mudburrow",
+      "zone": "Mud Burrow",
+      "areaIds": [
+        "G1_3"
+      ],
+      "level": 3,
+      "waypoint": false,
+      "items": [
+        {
+          "id": "devourer",
+          "category": "recommended",
+          "text": "Kill The Devourer (Treacherous Ground quest)",
+          "reward": "Uncut Skill Gem",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "devourer-tip",
+          "category": "boss",
+          "text": "It burrows and resurfaces under you. Keep moving and dodge-roll the emerge attack."
+        },
+        {
+          "id": "renly",
+          "category": "quest",
+          "text": "Back in town: turn in to Renly",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grelwood",
+      "zone": "The Grelwood",
+      "areaIds": [
+        "G1_4"
+      ],
+      "level": 4,
+      "waypoint": true,
+      "note": "First visit: grab the waypoint and find the Red Vale. You'll come back for the Tree of Souls.",
+      "items": [
+        {
+          "id": "find-redvale",
+          "category": "mandatory",
+          "text": "Find the entrance to The Red Vale"
+        },
+        {
+          "id": "cauldron",
+          "category": "recommended",
+          "text": "Areagne's Witch Hut: use the Cauldron (no fight needed)",
+          "reward": "Life + Mana flasks",
+          "tags": [
+            "flask"
+          ]
+        },
+        {
+          "id": "areagne",
+          "category": "optional",
+          "text": "Kill Areagne (hard at low level)",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "brambleghast",
+          "category": "optional",
+          "text": "Kill the Brambleghast",
+          "reward": "Uncut Skill Gem",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The Tree of Souls is near the middle. The Red Vale and Grim Tangle exits are on opposite sides of the zone."
+        },
+        {
+          "id": "diamond",
+          "category": "layout",
+          "text": "The four points of interest form a rough diamond. Once you've found them, the overworld map shows which way the Red Vale is."
+        }
+      ]
+    },
+    {
+      "id": "redvale",
+      "zone": "The Red Vale",
+      "areaIds": [
+        "G1_5"
+      ],
+      "level": 5,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "obelisks",
+          "category": "mandatory",
+          "text": "Activate the 3 Obelisks of Rust and survive the waves to collect the 3 Runed Girdles"
+        },
+        {
+          "id": "rustking",
+          "category": "mandatory",
+          "text": "The third obelisk spawns The Rust King. He drops the last girdle.",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall. Exception: a bump-out with an obelisk in it and no checkpoint means all three obelisks are on the center island."
+        },
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "Waypoint to town: give the girdles to Renly for the Runed Spikes, then talk to Una"
+        }
+      ]
+    },
+    {
+      "id": "grelwood-2",
+      "zone": "The Grelwood",
+      "areaIds": [
+        "G1_4"
+      ],
+      "level": 4,
+      "waypoint": true,
+      "note": "Return visit: Tree of Souls.",
+      "items": [
+        {
+          "id": "seals",
+          "category": "mandatory",
+          "text": "Drive the Runed Spikes into the 3 Runic Seals at the Tree of Souls (summon Una if prompted)"
+        },
+        {
+          "id": "grimtangle",
+          "category": "mandatory",
+          "text": "Head to the Grim Tangle entrance"
+        },
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "Optional: port to town and talk to Una"
+        }
+      ]
+    },
+    {
+      "id": "grimtangle",
+      "zone": "The Grim Tangle",
+      "areaIds": [
+        "G1_6"
+      ],
+      "level": 6,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Go through to the Cemetery of the Eternals"
+        },
+        {
+          "id": "ervig",
+          "category": "optional",
+          "text": "Kill Ervig, the Rotted Druid",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The path pushes you forward but can spiral, dead-end or put the exit behind you. Keep moving wherever it lets you and skip fights."
+        }
+      ]
+    },
+    {
+      "id": "cemetery",
+      "zone": "Cemetery of the Eternals",
+      "areaIds": [
+        "G1_7"
+      ],
+      "level": 7,
+      "waypoint": true,
+      "note": "Hub zone: do both underground areas, then come back to the Memorial Gate.",
+      "items": [
+        {
+          "id": "lachlann",
+          "category": "quest",
+          "text": "Talk to Lachlann the Lost"
+        },
+        {
+          "id": "ruins",
+          "category": "recommended",
+          "text": "Ancient Ruins grave site near the zone edge",
+          "reward": "Guaranteed ring",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Clear the outside first (wall at the edge of your light radius), then check the middle. The Tomb and Mausoleum entrances are on opposite sides; take both waypoints."
+        }
+      ]
+    },
+    {
+      "id": "tomb",
+      "zone": "Tomb of the Consort",
+      "areaIds": [
+        "G1_9"
+      ],
+      "level": 9,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "asinia",
+          "category": "mandatory",
+          "text": "Kill Asinia, the Praetor's Consort and take her key piece",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "trove",
+          "category": "optional",
+          "text": "Embattled Trove ambush",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The zone splits. Check both sides: one often has the support gem event."
+        }
+      ]
+    },
+    {
+      "id": "mausoleum",
+      "zone": "Mausoleum of the Praetor",
+      "areaIds": [
+        "G1_8"
+      ],
+      "level": 8,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "draven",
+          "category": "mandatory",
+          "text": "Kill Draven, the Eternal Praetor and take his key piece",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "riches",
+          "category": "optional",
+          "text": "Forgotten Riches (gold + rare chest)"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Find the round \"wheel\" tile in the center. Draven is usually on the far side; if not, he's in a corner along the shorter wall."
+        }
+      ]
+    },
+    {
+      "id": "cemetery-2",
+      "zone": "Cemetery of the Eternals",
+      "areaIds": [
+        "G1_7"
+      ],
+      "level": 7,
+      "waypoint": true,
+      "note": "Return visit: Memorial Gate.",
+      "items": [
+        {
+          "id": "gate",
+          "category": "mandatory",
+          "text": "Open the Memorial Gate with both key pieces"
+        },
+        {
+          "id": "lament",
+          "category": "mandatory",
+          "text": "Kill Lachlann of Endless Lament at the family grave and pick up Count Lachlann's Ring",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "Walk into the Hunting Grounds, take its waypoint, then port to town and talk to Una"
+        }
+      ]
+    },
+    {
+      "id": "hunting",
+      "zone": "Hunting Grounds",
+      "areaIds": [
+        "G1_11"
+      ],
+      "level": 10,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "crowbell",
+          "category": "mandatory",
+          "text": "Kill The Crowbell",
+          "reward": "+2 Weapon Set Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ]
+        },
+        {
+          "id": "crowbell-nav",
+          "category": "layout",
+          "text": "Hug a wall and skip the middle; the exit is on an edge. Crowbell's arena is behind a wooden swing door."
+        },
+        {
+          "id": "ritual",
+          "category": "recommended",
+          "text": "Ritual Site",
+          "reward": "Uncut Skill Gem (lv4)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "dryadic",
+          "category": "optional",
+          "text": "Dryadic Ritual",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "order",
+          "category": "quest",
+          "text": "Find the Freythorn entrance and do Freythorn before Ogham Farmlands"
+        }
+      ]
+    },
+    {
+      "id": "freythorn",
+      "zone": "Freythorn",
+      "areaIds": [
+        "G1_12"
+      ],
+      "level": 11,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "altars",
+          "category": "mandatory",
+          "text": "Cleanse the 3 Ritual Altars, then the large altar at the top"
+        },
+        {
+          "id": "king",
+          "category": "mandatory",
+          "text": "Kill The King in the Mists, then use the Gembloom Skull",
+          "reward": "+30 Spirit + Uncut Spirit Gem",
+          "tags": [
+            "permanent",
+            "spirit",
+            "spirit-gem"
+          ]
+        },
+        {
+          "id": "king-tip",
+          "category": "boss",
+          "text": "Purple debuff: keep moving or you freeze. Red debuff: stand still. You can stun him out of it."
+        },
+        {
+          "id": "finn",
+          "category": "quest",
+          "text": "In town, talk to Finn and pick a charm (Sapphire helps against the Act 1 boss)",
+          "tags": [
+            "charm"
+          ]
+        },
+        {
+          "id": "una-flasks",
+          "category": "vendor",
+          "text": "While in town: check Una for better flasks"
+        }
+      ]
+    },
+    {
+      "id": "farmlands",
+      "zone": "Ogham Farmlands",
+      "areaIds": [
+        "G1_13_1"
+      ],
+      "level": 12,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "lute",
+          "category": "mandatory",
+          "text": "Find Una's Lute in a hut behind broken carts, then return it to Una",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ]
+        },
+        {
+          "id": "signs",
+          "category": "layout",
+          "text": "Follow the road to the wagons blocking it: Pounce over them to land at Una's hut. Otherwise keep following the road and signposts to Ogham Village."
+        },
+        {
+          "id": "mutt",
+          "category": "optional",
+          "text": "Rare Feral Mutt in the crop circle",
+          "reward": "Uncut Skill Gem (lv4)",
+          "tags": [
+            "gem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village",
+      "zone": "Ogham Village",
+      "areaIds": [
+        "G1_13_2"
+      ],
+      "level": 13,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "tools",
+          "category": "mandatory",
+          "text": "Pick up Renly's Smithing Tools (large building with an anvil sign)",
+          "detail": "Return them to Renly to unlock the Salvage Bench."
+        },
+        {
+          "id": "chest",
+          "category": "recommended",
+          "text": "Blacksmith's Chest next to the tools",
+          "reward": "Artificer's Orb + Blank Rune",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "executioner",
+          "category": "mandatory",
+          "text": "Kill The Executioner and free Leitis at the top of the platform",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "exec-tip",
+          "category": "boss",
+          "text": "Watch for his slam wind-ups and walk or dodge-roll out."
+        },
+        {
+          "id": "salvage",
+          "category": "craft",
+          "text": "Salvage Bench (Renly): salvage quality and socketed gear into currency shards"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Follow the road to the blacksmith (Renly's tools), then check the overworld map for the exit direction. It's sometimes wrong."
+        }
+      ]
+    },
+    {
+      "id": "ramparts",
+      "zone": "The Manor Ramparts",
+      "areaIds": [
+        "G1_14"
+      ],
+      "level": 14,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "Take the waypoint and port to town: Leitis gives an Uncut Skill Gem. Turn in the Lute and Tools if you haven't yet.",
+          "reward": "Uncut Skill Gem (lv5)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "gallows",
+          "category": "optional",
+          "text": "The Gallows: cut down the Hanged Man from downstairs",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ],
+          "detail": "Touch the gallows and roll away, so the gem drops on the ground instead of on the gallows."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall. One direction is a dead end, and the path often makes a U-turn."
+        }
+      ]
+    },
+    {
+      "id": "manor",
+      "zone": "Ogham Manor",
+      "areaIds": [
+        "G1_15"
+      ],
+      "level": 15,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "candlemass",
+          "category": "mandatory",
+          "text": "Kill Candlemass, the Living Rite (first floor)",
+          "reward": "+20 Max Life",
+          "tags": [
+            "permanent",
+            "life"
+          ]
+        },
+        {
+          "id": "count",
+          "category": "mandatory",
+          "text": "Kill Count Geonor (Act 1 boss)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "count-tip",
+          "category": "boss",
+          "text": "He fights in human and wolf phases, then a fog phase, then wolf form with arena-wide AoE. Get 30–40% cold res first."
+        },
+        {
+          "id": "boots",
+          "category": "vendor",
+          "text": "Before Act 2: check vendors for movement-speed boots and a weapon upgrade"
+        },
+        {
+          "id": "hooded",
+          "category": "quest",
+          "text": "Port to town and talk to The Hooded One to travel to Act 2"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Floors 1 and 2 run in opposite directions (e.g. southwest, then northeast); floor 3 needs exploring. Where a hallway splits in two, take the single hallway. Count Geonor is on the northwest edge: you enter his arena from the southeast."
+        }
+      ]
+    }
+  ]
+}

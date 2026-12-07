@@ -1,0 +1,660 @@
+{
+  "id": "act4",
+  "name": "Act 4: Kingsmarch & the Isles",
+  "short": "A4",
+  "order": 40,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "town1",
+      "zone": "Kingsmarch",
+      "areaIds": [
+        "G4_town"
+      ],
+      "kind": "town",
+      "note": "You sail to the islands from here. They can be done in any order. This route follows zone level.",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to Doryani, Alva, Rog, Tujen and Ange. This unlocks trading, hideouts and the Currency Exchange."
+        },
+        {
+          "id": "sail",
+          "category": "layout",
+          "text": "Talk to Makoru at the docks to sail to each island."
+        },
+        {
+          "id": "vendors",
+          "category": "vendor",
+          "text": "Dannig sells weapons and armour; Rog sells sceptres, flasks, rings and amulets; Tujen gambles"
+        }
+      ]
+    },
+    {
+      "id": "kedge",
+      "zone": "Kedge Bay",
+      "areaIds": [
+        "G4_2_1"
+      ],
+      "level": 46,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Find the entrance to Journey's End"
+        },
+        {
+          "id": "chest",
+          "category": "recommended",
+          "text": "Dead Man's Chest",
+          "reward": "Torn Map Piece"
+        },
+        {
+          "id": "ship",
+          "category": "optional",
+          "text": "Chest on the Abandoned Ship",
+          "reward": "Maybe a Lesser Jeweller's",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear: run along the beach."
+        }
+      ]
+    },
+    {
+      "id": "journeys",
+      "zone": "Journey's End",
+      "areaIds": [
+        "G4_2_2"
+      ],
+      "level": 47,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "hartlin",
+          "category": "mandatory",
+          "text": "Kill Captain Hartlin",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "spikes",
+          "category": "mandatory",
+          "text": "Give the Verisium to Dannig for Verisium Spikes, then use them on the Karui Totems to free Freya"
+        },
+        {
+          "id": "omniphobia",
+          "category": "mandatory",
+          "text": "Kill Omniphobia, Fear Manifest, then talk to Tujen",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ],
+          "detail": "Tujen also gives an Uncut Skill Gem (lv13)."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Run away from the entrance to reach the exit."
+        }
+      ]
+    },
+    {
+      "id": "prison",
+      "zone": "Abandoned Prison",
+      "areaIds": [
+        "G4_5_1"
+      ],
+      "level": 47,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "goddess",
+          "category": "mandatory",
+          "text": "Find the Chapel Key and use the Goddess of Justice",
+          "reward": "+30% Flask Life or Mana Recovery",
+          "tags": [
+            "permanent",
+            "choice",
+            "flask"
+          ],
+          "detail": "You can swap this choice later."
+        },
+        {
+          "id": "armoury",
+          "category": "optional",
+          "text": "Secret Armoury behind a lever"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall to Solitary Confinement."
+        }
+      ]
+    },
+    {
+      "id": "solitary",
+      "zone": "Solitary Confinement",
+      "areaIds": [
+        "G4_5_2"
+      ],
+      "level": 48,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "prisoner",
+          "category": "mandatory",
+          "text": "Kill The Prisoner",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "pris-tip",
+          "category": "boss",
+          "text": "He regenerates at 50%, 25% and 10%. Fire the ballista at the arena edge to stop it. Each shot gives him a new ability."
+        },
+        {
+          "id": "hooded",
+          "category": "quest",
+          "text": "Talk to The Hooded One afterwards"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Run along the map edges, Pouncing or Leap Slamming over the gaps, to the boss."
+        }
+      ]
+    },
+    {
+      "id": "whakapanu",
+      "zone": "Whakapanu Island",
+      "areaIds": [
+        "G4_3_1"
+      ],
+      "level": 48,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "caverns",
+          "category": "mandatory",
+          "text": "Find the entrance to the Singing Caverns"
+        },
+        {
+          "id": "shark",
+          "category": "recommended",
+          "text": "Kill the Great White One at the Shark Pit and give the Shark Fin to Kaimana in Ngakanu",
+          "reward": "Permanent choice",
+          "tags": [
+            "permanent",
+            "choice"
+          ],
+          "detail": "Kaom's Lesson: +30% Armour, Evasion and Energy Shield. Rakiata's Lesson: armour applies to elemental damage, plus deflection and faster ES recharge. This choice is permanent."
+        },
+        {
+          "id": "crab",
+          "category": "optional",
+          "text": "Rare crab in the Crabshell Cavern",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "pirate",
+          "category": "recommended",
+          "text": "Petrified Pirate",
+          "reward": "Torn Map Piece"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The hardest layout in the campaign: hug a wall and keep moving."
+        }
+      ]
+    },
+    {
+      "id": "singing",
+      "zone": "Singing Caverns",
+      "areaIds": [
+        "G4_3_2"
+      ],
+      "level": 49,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "diamora",
+          "category": "mandatory",
+          "text": "Kill Diamora, Song of Death and free Matiki",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "dia-tip",
+          "category": "boss",
+          "text": "Avoid her petrifying song and gaze. A Thawing charm helps."
+        },
+        {
+          "id": "clam",
+          "category": "recommended",
+          "text": "Beckoning Clam: give the Humming Pearl to Rog in town",
+          "reward": "Rare all-res amulet",
+          "tags": [
+            "gear",
+            "resist"
+          ]
+        },
+        {
+          "id": "ship",
+          "category": "quest",
+          "text": "Back at the ship, this unlocks the Eye of Hinekora"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "A big ring with an empty middle. Go north first: Diamora is usually north or west, on the inner or outer side."
+        }
+      ]
+    },
+    {
+      "id": "eye",
+      "zone": "Eye of Hinekora",
+      "areaIds": [
+        "G4_4_1"
+      ],
+      "level": 49,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "well",
+          "category": "mandatory",
+          "text": "Talk to Matiki and Navali, then look into the Well of Passing"
+        },
+        {
+          "id": "silent",
+          "category": "mandatory",
+          "text": "The Silent Hall (secret behind a checkpoint near the end of the zone)",
+          "reward": "+5% Max Mana",
+          "tags": [
+            "permanent",
+            "mana"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear."
+        }
+      ]
+    },
+    {
+      "id": "halls",
+      "zone": "Halls of the Dead",
+      "areaIds": [
+        "G4_4_2"
+      ],
+      "level": 50,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "tawhoa",
+          "category": "mandatory",
+          "text": "Tawhoa's Test (Blank Tattoo)",
+          "reward": "+5 Dex or +5% Lightning Res",
+          "tags": [
+            "permanent",
+            "choice",
+            "attribute"
+          ]
+        },
+        {
+          "id": "tasalio",
+          "category": "mandatory",
+          "text": "Tasalio's Test (Blank Tattoo)",
+          "reward": "+5 Int or +5% Cold Res",
+          "tags": [
+            "permanent",
+            "choice",
+            "attribute"
+          ]
+        },
+        {
+          "id": "ngamahu",
+          "category": "mandatory",
+          "text": "Ngamahu's Test (Blank Tattoo)",
+          "reward": "+5 Str or +5% Fire Res",
+          "tags": [
+            "permanent",
+            "choice",
+            "attribute"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear, but the tests are in side areas and easy to miss."
+        },
+        {
+          "id": "permanent",
+          "category": "quest",
+          "text": "Tattoo choices are permanent. Pick by your attribute needs first and resists second."
+        },
+        {
+          "id": "yama",
+          "category": "mandatory",
+          "text": "Kill Yama the White, then talk to Hinekora",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive",
+            "boss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancestors",
+      "zone": "Trial of the Ancestors",
+      "areaIds": [
+        "G4_4_3"
+      ],
+      "level": 51,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "asc",
+          "category": "trial",
+          "text": "Trial of the Ancestors ascendancy arrives in 1.0. The unlock criteria are not known yet.",
+          "verify": true
+        }
+      ]
+    },
+    {
+      "id": "kin",
+      "zone": "Isle of Kin",
+      "areaIds": [
+        "G4_1_1"
+      ],
+      "level": 50,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "warrens",
+          "category": "mandatory",
+          "text": "Find the entrance to the Volcanic Warrens"
+        },
+        {
+          "id": "beast",
+          "category": "recommended",
+          "text": "Kill The Blind Beast. Dannig trades its Blank Greater Rune.",
+          "reward": "Greater Rune",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "fossil",
+          "category": "recommended",
+          "text": "Fossilised Formation by the outer wall",
+          "reward": "Lesser Jeweller's Orb",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "pen",
+          "category": "optional",
+          "text": "Rare beast in the Beast Pen",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "sailor",
+          "category": "recommended",
+          "text": "Flayed Sailor on the shore",
+          "reward": "Torn Map Piece"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The Flayed Sailor's map piece is usually along the beach wall near the start. The exit is in the direction the pier and boat point; past the caged beasts, keep going the same way."
+        }
+      ]
+    },
+    {
+      "id": "warrens",
+      "zone": "Volcanic Warrens",
+      "areaIds": [
+        "G4_1_2"
+      ],
+      "level": 51,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "krutog",
+          "category": "mandatory",
+          "text": "Kill Krutog, Lord of Kin in the throne room at the end of the cave",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "golems",
+          "category": "recommended",
+          "text": "Volcanic Nest: kill the Fire and Lightning golems. The last one killed decides which ring drops.",
+          "reward": "Ruby/Topaz ring",
+          "tags": [
+            "gear",
+            "resist"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall."
+        }
+      ]
+    },
+    {
+      "id": "shrike",
+      "zone": "Shrike Island",
+      "areaIds": [
+        "G4_7"
+      ],
+      "level": 51,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "scourge",
+          "category": "mandatory",
+          "text": "Kill the Scourge of the Skies",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "nest",
+          "category": "recommended",
+          "text": "Corpse Nest (secret): the last Torn Map Piece",
+          "reward": "Torn Map Piece"
+        },
+        {
+          "id": "makoru",
+          "category": "optional",
+          "text": "Give all 4 Torn Map Pieces to Makoru to unlock Plunder's Point (Expedition)"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "A big spiral: follow the outside and only enter caves when there's no other way. The map piece is in a cave with a checkpoint in front of it."
+        }
+      ]
+    },
+    {
+      "id": "arastas",
+      "zone": "Arastas",
+      "areaIds": [
+        "G4_8b"
+      ],
+      "aliases": [
+        "Arastas"
+      ],
+      "level": 52,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "torvian",
+          "category": "mandatory",
+          "text": "Kill Torvian, Hand of the Saviour",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "tor-tip",
+          "category": "boss",
+          "text": "His casters empower him. Dodge the Rock Toss after he throws it to interrupt the empower."
+        },
+        {
+          "id": "bells",
+          "category": "recommended",
+          "text": "Ring both Golden Bells, up and down from the cliffside checkpoint",
+          "reward": "3 Regal + 3 Exalted",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "marius",
+          "category": "vendor",
+          "text": "Servitor Marius sells caster gear"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Town, caves, then town; the exit is in the direction the entrance points. At the cliffside checkpoint, ring the bell one way (up or down), then the other bell the opposite way. Reset to that checkpoint and carry on forward."
+        }
+      ]
+    },
+    {
+      "id": "excavation",
+      "zone": "The Excavation",
+      "areaIds": [
+        "G4_10"
+      ],
+      "level": 52,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "benedictus",
+          "category": "mandatory",
+          "text": "Kill Benedictus, First Herald",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "weapon",
+          "category": "mandatory",
+          "text": "Follow Tavakai and Makoru to the Weapon (story betrayal)"
+        },
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "In town, talk to The Hooded One and Rhodri, then sail to Ngakanu"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Move away from the entrance and hug any wall."
+        }
+      ]
+    },
+    {
+      "id": "ngakanu",
+      "zone": "Ngakanu",
+      "areaIds": [
+        "G4_11_1b"
+      ],
+      "level": 53,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "fight",
+          "category": "mandatory",
+          "text": "Fight through the village to the Heart of the Tribe"
+        },
+        {
+          "id": "ruhaki",
+          "category": "vendor",
+          "text": "Ruhaki (blacksmith) has a shop here"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Past the checkpoint and wooden gates, hug any wall: the exit is along a wall."
+        },
+        {
+          "id": "kaimana",
+          "category": "quest",
+          "text": "Kaimana is here: turn in the Shark Fin from Whakapanu Island"
+        }
+      ]
+    },
+    {
+      "id": "heart",
+      "zone": "Heart of the Tribe",
+      "areaIds": [
+        "G4_11_2"
+      ],
+      "level": 53,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "tavakai",
+          "category": "mandatory",
+          "text": "Kill Tavakai, the Chieftain (Act 4 boss)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "tav-tip",
+          "category": "boss",
+          "text": "Multi-phase fight with five elements. Watch your positioning, dodge precisely and bring life recovery."
+        },
+        {
+          "id": "meeting",
+          "category": "recommended",
+          "text": "Meeting House (secret): a room of chests before the boss"
+        },
+        {
+          "id": "hooded",
+          "category": "quest",
+          "text": "Back in Kingsmarch, talk to The Hooded One to start the Interludes"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear after the first checkpoint. If you see another checkpoint, go the other way: that side is an event and a dead end."
+        }
+      ]
+    }
+  ]
+}

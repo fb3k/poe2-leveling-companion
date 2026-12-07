@@ -1,0 +1,91 @@
+{
+  "id": "interlude2",
+  "name": "Interlude 2: The Stolen Barya",
+  "short": "I2",
+  "order": 60,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "town",
+      "zone": "The Khari Bazaar",
+      "areaIds": ["P2_Town"],
+      "kind": "town",
+      "items": [
+        { "id": "talk", "category": "quest", "text": "Talk to The Hooded One, Sekhema Asala, Zarka and Risu" },
+        { "id": "asc2", "category": "trial", "text": "Second ascendancy: Trial of the Sekhemas floor 2 (higher-level Barya) or Trial of Chaos with a higher-level Ultimatum", "reward": "+2 Ascendancy Points", "verify": true }
+      ]
+    },
+    {
+      "id": "crossing",
+      "zone": "The Khari Crossing",
+      "areaIds": ["P2_1"],
+      "level": 57,
+      "waypoint": false,
+      "items": [
+        { "id": "gift", "category": "mandatory", "text": "Head north to the Molten Shrine (Skullmaw Stairway) and use the Molten One's Gift", "reward": "+5% Max Life", "tags": ["permanent", "life"] },
+        { "id": "bosses", "category": "mandatory", "text": "Kill Akthi, the Final Sting and Anundr, the Sandworm, then talk to Risu", "reward": "+2 Passive Points", "tags": ["permanent", "passive", "boss"] },
+        { "id": "wps", "category": "layout", "text": "Very large zone. Collect the Pools of Khatal and Galai Gates waypoints before you leave." }
+      ]
+    },
+    {
+      "id": "pools",
+      "zone": "Pools of Khatal",
+      "areaIds": ["P2_2"],
+      "level": 58,
+      "waypoint": true,
+      "items": [
+        { "id": "exit", "category": "mandatory", "text": "Go through to the Sel Khari Sanctuary (nothing else to do here)" }
+      ]
+    },
+    {
+      "id": "sanctuary",
+      "zone": "Sel Khari Sanctuary",
+      "areaIds": ["P2_3"],
+      "level": 58,
+      "waypoint": true,
+      "items": [
+        { "id": "elzarah", "category": "mandatory", "text": "Kill Elzarah, the Cobra Lord", "tags": ["boss"] },
+        { "id": "baryas", "category": "optional", "text": "Put Yoon's Barya and Rangeen's Barya on the opposing altars for 2 wishes", "reward": "Rare ring/amulet/jewel", "tags": ["gear"] }
+      ]
+    },
+    {
+      "id": "galai",
+      "zone": "The Galai Gates",
+      "areaIds": ["P2_5"],
+      "level": 59,
+      "waypoint": true,
+      "items": [
+        { "id": "vornas", "category": "mandatory", "text": "Kill Vornas, the Fell Flame to open the way to Qimah", "tags": ["boss"] }
+      ]
+    },
+    {
+      "id": "qimah",
+      "zone": "Qimah",
+      "areaIds": ["P2_6"],
+      "level": 59,
+      "waypoint": true,
+      "items": [
+        { "id": "pillar", "category": "mandatory", "text": "Use one of the Seven Pillars (Orbala's Pillar) to pick a boon", "reward": "Choice of boon", "tags": ["permanent", "choice"], "detail": "Choose +5 all attributes, +5% elemental res, +12% cooldown recovery, +3% movement speed, +20% presence area or +15% global defences. Avoid Alima's Disgrace, the XP boon that inverts the others. You can swap later." },
+        { "id": "nav", "category": "layout", "text": "The pillars are in a niche on the outer edge of the map and are easy to miss." },
+        { "id": "farm", "category": "optional", "text": "Dense zone: a good place to farm XP before the reservoir boss" }
+      ]
+    },
+    {
+      "id": "reservoir",
+      "zone": "Qimah Reservoir",
+      "areaIds": ["P2_7"],
+      "level": 59,
+      "waypoint": true,
+      "items": [
+        { "id": "azmadi", "category": "mandatory", "text": "Kill Azmadi, the Faridun Prince", "tags": ["boss"] },
+        { "id": "tip", "category": "boss", "text": "A hard fight. Burst him down or keep dodge-rolling to make damage windows." },
+        { "id": "wells", "category": "optional", "text": "Fill each Sacred Well with a Vial of Sacred Water", "reward": "Random currency", "tags": ["currency"] },
+        { "id": "barya", "category": "mandatory", "text": "Use the Grand Barya, talk to Jado and Asala, then to The Hooded One to leave" }
+      ]
+    }
+  ]
+}
