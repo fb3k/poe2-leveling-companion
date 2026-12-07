@@ -1,0 +1,767 @@
+{
+  "id": "act2",
+  "name": "Act 2: Vastiri Desert",
+  "short": "A2",
+  "order": 20,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "outskirts",
+      "zone": "Vastiri Outskirts",
+      "areaIds": [
+        "G2_1"
+      ],
+      "level": 16,
+      "items": [
+        {
+          "id": "rathbreaker",
+          "category": "mandatory",
+          "text": "Kill Rathbreaker, then clear the final swarm",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "rath-tip",
+          "category": "boss",
+          "text": "Stay away from the cliff edges, where ranged enemies throw javelins. Bring area damage for the adds."
+        },
+        {
+          "id": "zarka",
+          "category": "quest",
+          "text": "In the caravan, talk to Zarka",
+          "reward": "Uncut Skill Gem (lv5)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall until you reach Rathbreaker. Spiky hyena props mark his arena."
+        },
+        {
+          "id": "camp",
+          "category": "recommended",
+          "text": "Camp along the other wall",
+          "reward": "Uncut Support Gem (lv2)",
+          "tags": [
+            "support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "town1",
+      "zone": "The Ardura Caravan",
+      "areaIds": [
+        "G2_town"
+      ],
+      "kind": "town",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to The Hooded One and Sekhema Asala to unlock the Desert Map"
+        },
+        {
+          "id": "map",
+          "category": "layout",
+          "text": "Travel with the Desert Map. Quest destinations are marked with a golden chisel icon."
+        },
+        {
+          "id": "shop",
+          "category": "vendor",
+          "text": "Good place to shop for gear upgrades"
+        }
+      ]
+    },
+    {
+      "id": "quarry",
+      "zone": "Mawdun Quarry",
+      "areaIds": [
+        "G2_10_1"
+      ],
+      "level": 17,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "mine",
+          "category": "mandatory",
+          "text": "Find the entrance to the Mawdun Mine"
+        },
+        {
+          "id": "cache",
+          "category": "recommended",
+          "text": "Faridun War Cache, past a bridge near a checkpoint",
+          "reward": "Artificer's Orb",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Cross each open area diagonally. The checkpoint marks the real exit from an open area."
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "zone": "Mawdun Mine",
+      "areaIds": [
+        "G2_10_2"
+      ],
+      "level": 18,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "rudja",
+          "category": "mandatory",
+          "text": "Kill Rudja, the Dread Engineer and free Risu",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "rudja-tip",
+          "category": "boss",
+          "text": "Fire damage: bring fire res or a Ruby charm."
+        },
+        {
+          "id": "essence",
+          "category": "optional",
+          "text": "Guaranteed Lesser Essence of Insulation in the zone",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "Port to town and talk to Risu and Asala"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Diamond-shaped; Rudja is usually at the top. After the first checkpoint, hug the left edge (dead ends are in the middle) and follow the rails northeast. The boss tile is round with junk on the floor."
+        }
+      ]
+    },
+    {
+      "id": "traitors",
+      "zone": "Traitor's Passage",
+      "areaIds": [
+        "G2_2"
+      ],
+      "level": 19,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "balbala",
+          "category": "mandatory",
+          "text": "Kill Balbala, the Traitor and take Balbala's Barya (unlocks the Trial of the Sekhemas)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "seal",
+          "category": "layout",
+          "text": "The Ancient Seal is near a Lore Pillar."
+        },
+        {
+          "id": "bell",
+          "category": "recommended",
+          "text": "Bell Chest",
+          "reward": "Uncut Skill Gem (lv6)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hallways: hug a wall and keep moving away from the entrance."
+        }
+      ]
+    },
+    {
+      "id": "halani",
+      "zone": "The Halani Gates",
+      "areaIds": [
+        "G2_3"
+      ],
+      "level": 20,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "asala",
+          "category": "mandatory",
+          "text": "Summon Asala and protect her while she pulls the 3 gate levers"
+        },
+        {
+          "id": "jamanra",
+          "category": "mandatory",
+          "text": "Fight Jamanra, the Risen King. At low life he retreats into the sandstorm.",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "lim",
+          "category": "optional",
+          "text": "L'im the Impaler (optional rare, no gem drop)"
+        },
+        {
+          "id": "zarka",
+          "category": "quest",
+          "text": "In town, talk to Zarka for a gem, then talk to Asala at the lead cart to unlock the next 3 quests",
+          "reward": "Uncut Skill Gem (lv7)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear. Don't wait for Asala at the first gate. At the checkpoint by the second gate, reset to bring her to you."
+        }
+      ]
+    },
+    {
+      "id": "sekhemas",
+      "zone": "Trial of the Sekhemas",
+      "areaIds": [
+        "G2_13",
+        "Sanctum_1_Foyer_1"
+      ],
+      "level": 22,
+      "note": "First ascendancy. You can do it now or come back later from the Desert Map.",
+      "items": [
+        {
+          "id": "trial",
+          "category": "trial",
+          "text": "Put Balbala's Barya and an Urn Relic on the altar and clear floor 1 (boss: Rattlecage, the Earthbreaker)",
+          "reward": "2 Ascendancy Points",
+          "tags": [
+            "permanent"
+          ]
+        },
+        {
+          "id": "altar",
+          "category": "trial",
+          "text": "Use the Altar of Ascendancy in the treasure room"
+        },
+        {
+          "id": "honour",
+          "category": "boss",
+          "text": "Honour drops when you take hits, and losing it all fails the run. Slow or melee builds may prefer the Trial of Chaos in Act 3."
+        },
+        {
+          "id": "aug",
+          "category": "craft",
+          "text": "Use an Orb of Augmentation on the Urn Relic if you have one"
+        }
+      ]
+    },
+    {
+      "id": "badlands",
+      "zone": "Mastodon Badlands",
+      "areaIds": [
+        "G2_5_1"
+      ],
+      "level": 24,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "bonepits",
+          "category": "mandatory",
+          "text": "Find the entrance to The Bone Pits (A Theft of Ivory)"
+        },
+        {
+          "id": "lightless",
+          "category": "recommended",
+          "text": "Find the Lightless Passage entrance, reach the Well of Souls and talk to the Lurking Creature",
+          "detail": "Not required. Unlocks Abyss desecrated crafting."
+        },
+        {
+          "id": "effigy",
+          "category": "optional",
+          "text": "The Effigy",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall to find the Bone Pits and the Lightless Passage. The Abyss here is good XP."
+        }
+      ]
+    },
+    {
+      "id": "lightless",
+      "zone": "Lightless Passage",
+      "areaIds": [
+        "Abyss_Intro"
+      ],
+      "level": 22,
+      "items": [
+        {
+          "id": "well",
+          "category": "recommended",
+          "text": "Go through to The Well of Souls and talk to the Lurking Creature"
+        },
+        {
+          "id": "back",
+          "category": "quest",
+          "text": "Afterwards, waypoint back to the Mastodon Badlands"
+        }
+      ],
+      "note": "Optional side area (unlocks Abyss crafting)."
+    },
+    {
+      "id": "well",
+      "zone": "The Well of Souls",
+      "areaIds": [
+        "Abyss_Hub"
+      ],
+      "level": 22,
+      "items": [
+        {
+          "id": "creature",
+          "category": "recommended",
+          "text": "Talk to the Lurking Creature"
+        },
+        {
+          "id": "abyss",
+          "category": "craft",
+          "text": "Desecrated currency is now unlocked: use Abyssal bones on gear to add a hidden modifier"
+        }
+      ],
+      "note": "Optional side area (unlocks Abyss crafting)."
+    },
+    {
+      "id": "bonepits",
+      "zone": "The Bone Pits",
+      "areaIds": [
+        "G2_5_2"
+      ],
+      "level": 25,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "bosses",
+          "category": "mandatory",
+          "text": "Kill Iktab, the Deathlord and Ekbab, Ancient Steed for the Mastodon Tusks",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "relic",
+          "category": "mandatory",
+          "text": "Kill monsters until the Sun Clan Relic drops (needed for the charm slot)"
+        },
+        {
+          "id": "zarka",
+          "category": "quest",
+          "text": "Give the tusks to Zarka in town",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Head away from the entrance in the direction of the hallway. Hug a wall if needed."
+        }
+      ]
+    },
+    {
+      "id": "keth",
+      "zone": "Keth",
+      "areaIds": [
+        "G2_4_1"
+      ],
+      "level": 21,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "kabala",
+          "category": "mandatory",
+          "text": "Kill Kabala, Constrictor Queen",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ]
+        },
+        {
+          "id": "kabala-nav",
+          "category": "layout",
+          "text": "Kabala is near the middle. Snakes only spawn on the way to her: follow them."
+        },
+        {
+          "id": "relic",
+          "category": "mandatory",
+          "text": "Kill snakes and hyenas until the Kabala Clan Relic drops"
+        },
+        {
+          "id": "shrine",
+          "category": "optional",
+          "text": "Abandoned Shrine",
+          "reward": "Magic amulet",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "exit",
+          "category": "layout",
+          "text": "The exit is across from the entrance. Sand turning to red stone means you're close; red brick marks the exit."
+        }
+      ]
+    },
+    {
+      "id": "lostcity",
+      "zone": "The Lost City",
+      "areaIds": [
+        "G2_4_2"
+      ],
+      "level": 22,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Find the entrance to the Buried Shrines"
+        },
+        {
+          "id": "tomb",
+          "category": "recommended",
+          "text": "Golden Tomb",
+          "reward": "Uncut Spirit Gem",
+          "tags": [
+            "spirit-gem"
+          ]
+        },
+        {
+          "id": "beetle",
+          "category": "optional",
+          "text": "Gilded Beetle",
+          "reward": "Random jewel",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Walk forward to a wall, then pick left or right. If you hit the boundary, turn back: the bridge is the other way. After the bridge, hug the outer wall to the exit."
+        }
+      ]
+    },
+    {
+      "id": "shrines",
+      "zone": "Buried Shrines",
+      "areaIds": [
+        "G2_4_3"
+      ],
+      "level": 23,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "azarian",
+          "category": "mandatory",
+          "text": "Kill Azarian, the Forsaken Son",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "azarian-tip",
+          "category": "boss",
+          "text": "Break the four corner pots with care to limit the burning ground."
+        },
+        {
+          "id": "water",
+          "category": "mandatory",
+          "text": "After the fight, ignite the Water Goddess with the Everburning Cinders to get the Essence of Water"
+        },
+        {
+          "id": "offering",
+          "category": "recommended",
+          "text": "Elemental Offering: lightning is the usual pick, since the act boss deals lightning damage",
+          "reward": "Ring + Rune",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "sarc",
+          "category": "optional",
+          "text": "Guarded Sarcophagus",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "zarka",
+          "category": "quest",
+          "text": "Hand the Essence of Water to Zarka",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "A hallway at 90° as you walk in is the right way. If the map boundary is right there, run the other way. After each bridge, hug the outer boundary to the boss."
+        }
+      ]
+    },
+    {
+      "id": "valley",
+      "zone": "Valley of the Titans",
+      "areaIds": [
+        "G2_6"
+      ],
+      "level": 26,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "relics",
+          "category": "mandatory",
+          "text": "Place the Sun Clan and Kabala Clan Relics at the Relic Altar by the waypoint",
+          "reward": "+1 Charm Slot",
+          "tags": [
+            "permanent",
+            "charm",
+            "choice"
+          ],
+          "detail": "Choose +30% charm charges or +30% charm duration. You can change it later."
+        },
+        {
+          "id": "seals",
+          "category": "mandatory",
+          "text": "Activate the 3 Ancient Seals. The third opens the Titan Grotto."
+        },
+        {
+          "id": "abyss",
+          "category": "optional",
+          "text": "A guaranteed Abyss spawns here (experience and rare loot)"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear: three hallways, one per seal. Port back when done."
+        }
+      ]
+    },
+    {
+      "id": "grotto",
+      "zone": "The Titan Grotto",
+      "areaIds": [
+        "G2_7"
+      ],
+      "level": 27,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "zalmarath",
+          "category": "mandatory",
+          "text": "Kill Zalmarath, the Colossus and take the Flame Ruby",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "sword",
+          "category": "recommended",
+          "text": "Titan's Sword near a checkpoint",
+          "reward": "Lesser Rune",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "horn",
+          "category": "quest",
+          "text": "In town, Zarka gives a support gem and the Horn of the Vastiri. Sound the horn on the caravan at the Halani Gates to clear the sandstorm.",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug any wall."
+        }
+      ]
+    },
+    {
+      "id": "deshar",
+      "zone": "Deshar",
+      "areaIds": [
+        "G2_8"
+      ],
+      "level": 28,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "letter",
+          "category": "mandatory",
+          "text": "Take the Final Letter from the Fallen Dekhara and give it to Shambrin in town",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ]
+        },
+        {
+          "id": "letter-nav",
+          "category": "layout",
+          "text": "Hallways split and rejoin in a diamond, then open into buildings; the way through is on the inner side. The Fallen Dekhara is beside one of the round buildings. The exit has lit lanterns."
+        },
+        {
+          "id": "skeleton",
+          "category": "recommended",
+          "text": "Unremembered Skeleton near a checkpoint",
+          "reward": "Artificer's Orb",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "twins",
+          "category": "optional",
+          "text": "The Watchful Twins",
+          "reward": "Barya + rare loot"
+        }
+      ]
+    },
+    {
+      "id": "mourning",
+      "zone": "Path of Mourning",
+      "areaIds": [
+        "G2_9_1"
+      ],
+      "level": 29,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Go through to the Spires of Deshar"
+        },
+        {
+          "id": "urn",
+          "category": "optional",
+          "text": "Hushed Urn",
+          "reward": "Uncut Support Gem",
+          "tags": [
+            "support"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Move away from the entrance; hug a wall when blocked."
+        }
+      ]
+    },
+    {
+      "id": "spires",
+      "zone": "The Spires of Deshar",
+      "areaIds": [
+        "G2_9_2"
+      ],
+      "level": 30,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "shrine",
+          "category": "mandatory",
+          "text": "Use the Sisters of Garukhan shrine",
+          "reward": "+10% Lightning Res",
+          "tags": [
+            "permanent",
+            "resist"
+          ]
+        },
+        {
+          "id": "torgul",
+          "category": "mandatory",
+          "text": "Kill Tor Gul, the Defiler",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "vendor",
+          "category": "vendor",
+          "text": "Vendors now sell level 30 items: check for 20% movement-speed boots, Colossal flasks and Solar amulets"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Laid out on a grid. Tor Gul is far from the entrance and waypoint. Bring lightning res."
+        }
+      ]
+    },
+    {
+      "id": "dreadnought",
+      "zone": "Dreadnought",
+      "areaIds": [
+        "G2_12"
+      ],
+      "aliases": [
+        "The Dreadnought"
+      ],
+      "level": 31,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "jamanra",
+          "category": "mandatory",
+          "text": "Kill Jamanra, the Abomination (Act 2 boss)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "jam-tip",
+          "category": "boss",
+          "text": "First a phase on the cart, then a phase in a circular arena."
+        },
+        {
+          "id": "hooded",
+          "category": "quest",
+          "text": "In town, talk to The Hooded One and Asala to travel to the Sandswept Marsh"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear."
+        },
+        {
+          "id": "level",
+          "category": "recommended",
+          "text": "Fight Jamanra at level 28+. If you're short, Ctrl+click the waypoint for a new instance and rerun the zone."
+        }
+      ]
+    }
+  ]
+}

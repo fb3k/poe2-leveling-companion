@@ -1,0 +1,694 @@
+{
+  "id": "act3",
+  "name": "Act 3: Utzaal Jungle",
+  "short": "A3",
+  "order": 30,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "marsh",
+      "zone": "Sandswept Marsh",
+      "areaIds": [
+        "G3_1"
+      ],
+      "level": 33,
+      "items": [
+        {
+          "id": "camp",
+          "category": "mandatory",
+          "text": "Make your way to the Ziggurat Encampment (Legacy of the Vaal)"
+        },
+        {
+          "id": "campfire",
+          "category": "recommended",
+          "text": "Basket at the Orok Campfire",
+          "reward": "Lesser Jeweller's Orb",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "rootdredge",
+          "category": "recommended",
+          "text": "Kill Rootdredge",
+          "reward": "Uncut Skill Gem (lv9)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "tree",
+          "category": "optional",
+          "text": "Corpses at the Hanging Tree",
+          "reward": "Magic ring",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Move away from the entrance. Rootdredge is about halfway through the swamp, with the Hanging Tree across from him. Past the bridges, one far corner has the exit and the other a level 3 support gem."
+        }
+      ]
+    },
+    {
+      "id": "town1",
+      "zone": "Ziggurat Encampment",
+      "areaIds": [
+        "G3_town"
+      ],
+      "kind": "town",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to Alva, Oswald and The Hooded One. Servi gives Local Knowledge (a world map with info icons)."
+        },
+        {
+          "id": "exit",
+          "category": "layout",
+          "text": "The Jungle Ruins exit is near the top of town."
+        },
+        {
+          "id": "servi",
+          "category": "vendor",
+          "text": "Servi sells caster gear"
+        }
+      ]
+    },
+    {
+      "id": "jungle",
+      "zone": "Jungle Ruins",
+      "areaIds": [
+        "G3_3"
+      ],
+      "level": 34,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "silverfist",
+          "category": "mandatory",
+          "text": "Kill Mighty Silverfist",
+          "reward": "+2 Weapon Set Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ],
+          "detail": "Dodge-roll his swing, slam and roll."
+        },
+        {
+          "id": "crypts",
+          "category": "layout",
+          "text": "The Venom Crypts entrance is next to the waypoint."
+        },
+        {
+          "id": "camp",
+          "category": "recommended",
+          "text": "Hidden trader camp (Gwendolyn Albright) and the Troubled Camp chest",
+          "reward": "Gear vendor + rare chest",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "barrens",
+          "category": "mandatory",
+          "text": "Find the exit to the Infested Barrens"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Run along the edges. The trader camp chest points toward the exit."
+        }
+      ]
+    },
+    {
+      "id": "crypts",
+      "zone": "The Venom Crypts",
+      "areaIds": [
+        "G3_4"
+      ],
+      "level": 35,
+      "waypoint": false,
+      "items": [
+        {
+          "id": "venom",
+          "category": "mandatory",
+          "text": "In the Den of the Serpent Priestess, loot the Corpse-snake Venom from the corpse, then give it to Servi",
+          "reward": "Permanent choice",
+          "tags": [
+            "permanent",
+            "choice"
+          ],
+          "detail": "+25% Stun Threshold, +30% Elemental Ailment Threshold or +25% Mana Regeneration. This choice is permanent. Servi also gives an Artificer's Orb."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall and explore."
+        }
+      ]
+    },
+    {
+      "id": "barrens",
+      "zone": "Infested Barrens",
+      "areaIds": [
+        "G3_2_1"
+      ],
+      "level": 35,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Find the exit to the Chimeral Wetlands"
+        },
+        {
+          "id": "wall",
+          "category": "layout",
+          "text": "The exit is in the direction the opening hallway points."
+        },
+        {
+          "id": "boots",
+          "category": "recommended",
+          "text": "Sebastian Carroway's camp: a vendor with rare boots, possibly with movement speed",
+          "tags": [
+            "gear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wetlands",
+      "zone": "Chimeral Wetlands",
+      "areaIds": [
+        "G3_5"
+      ],
+      "level": 36,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "chimera",
+          "category": "mandatory",
+          "text": "Kill Xyclucian, the Chimera, then loot the Chimeral Inscribed Ultimatum",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "chimera-tip",
+          "category": "boss",
+          "text": "Centre head breathes a fire cone, left head lightning, right head freezing breath. He breaks the stone platform to stun you."
+        },
+        {
+          "id": "trial",
+          "category": "trial",
+          "text": "The Temple of Chaos (Trial of Chaos) connects to this zone. The Ultimatum lets you enter it."
+        },
+        {
+          "id": "camp",
+          "category": "optional",
+          "text": "Ravaged Camp chest; a Toxic Bloom rare drops a magic amulet"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Check the overworld map and hug the west or east wall, whichever side the Machinarium is on."
+        }
+      ]
+    },
+    {
+      "id": "machinarium",
+      "zone": "Jiquani's Machinarium",
+      "areaIds": [
+        "G3_6_1"
+      ],
+      "level": 37,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "cores",
+          "category": "mandatory",
+          "text": "Use Small Soul Cores to open sections, then the exit to Jiquani's Sanctum"
+        },
+        {
+          "id": "blackjaw",
+          "category": "mandatory",
+          "text": "Kill Blackjaw, the Remnant and use the Flame Core",
+          "reward": "+10% Fire Res",
+          "tags": [
+            "permanent",
+            "resist"
+          ]
+        },
+        {
+          "id": "core-tip",
+          "category": "layout",
+          "text": "If you lose track of a Soul Core, reset at a checkpoint to put it back."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Once you have the core, follow the entry road to the end. Pounce, Blink or Leap Slam over the gaps in the walkway."
+        }
+      ]
+    },
+    {
+      "id": "sanctum",
+      "zone": "Jiquani's Sanctum",
+      "areaIds": [
+        "G3_6_2"
+      ],
+      "level": 38,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "generators",
+          "category": "mandatory",
+          "text": "Put Medium Soul Cores into the 2 generators"
+        },
+        {
+          "id": "gen-nav",
+          "category": "layout",
+          "text": "U-shaped: do the core at the end of each arm, reset at the checkpoint, then fight Zicoatl. In softcore, if a core doesn't drop, keep resetting at its checkpoint until it does."
+        },
+        {
+          "id": "zicoatl",
+          "category": "mandatory",
+          "text": "Talk to Alva, then kill Zicoatl, Warden of the Core",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "zic-tip",
+          "category": "boss",
+          "text": "To dodge the expanding triangle slam, stand near its corners."
+        },
+        {
+          "id": "core",
+          "category": "mandatory",
+          "text": "Take the Large Soul Core back to the Jungle Ruins"
+        }
+      ]
+    },
+    {
+      "id": "jungle-2",
+      "zone": "Jungle Ruins",
+      "areaIds": [
+        "G3_3"
+      ],
+      "level": 34,
+      "waypoint": true,
+      "note": "Return visit: open the Matlan Waterways.",
+      "items": [
+        {
+          "id": "altar",
+          "category": "mandatory",
+          "text": "Use the Large Soul Core on the Soul Core altar to open the Matlan Waterways"
+        }
+      ]
+    },
+    {
+      "id": "waterways",
+      "zone": "The Matlan Waterways",
+      "areaIds": [
+        "G3_2_2"
+      ],
+      "level": 39,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "pads",
+          "category": "mandatory",
+          "text": "Step on pressure pads to drain the canals, then pull the big lever at the end to reveal the Drowned City"
+        },
+        {
+          "id": "wp",
+          "category": "layout",
+          "text": "Linear. The waypoint is about halfway; the Azak Bog connects here."
+        },
+        {
+          "id": "belt",
+          "category": "recommended",
+          "text": "Ravaged Corpse near the Azak Bog entrance: summon Servi",
+          "reward": "Rare belt",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "narag",
+          "category": "optional",
+          "text": "Narag's Hut",
+          "reward": "Rare weapon",
+          "tags": [
+            "gear"
+          ]
+        },
+        {
+          "id": "alva",
+          "category": "quest",
+          "text": "Afterwards, talk to Alva at the base of the Ziggurat"
+        }
+      ]
+    },
+    {
+      "id": "bog",
+      "zone": "The Azak Bog",
+      "areaIds": [
+        "G3_7"
+      ],
+      "level": 40,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "ignagduk",
+          "category": "mandatory",
+          "text": "Kill Ignagduk, the Bog Witch and use the Gemrot Skull",
+          "reward": "+30 Spirit + Uncut Spirit Gem",
+          "tags": [
+            "permanent",
+            "spirit",
+            "spirit-gem"
+          ]
+        },
+        {
+          "id": "flameskin",
+          "category": "recommended",
+          "text": "Do the Flameskin Ritual (Ignagduk's Harvest) first if you are below 30–40% fire res"
+        },
+        {
+          "id": "ig-tip",
+          "category": "boss",
+          "text": "Phase 1: broom charges, and her bone walls knock her off. Below 75%: flame walls, fireballs and the Infernal Corridor."
+        },
+        {
+          "id": "spear",
+          "category": "quest",
+          "text": "Give Ignagduk's Ghastly Spear to Servi",
+          "reward": "Choice of charm",
+          "tags": [
+            "charm"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hug a wall; Ignagduk is usually on the map edge. Low on XP? The event checkpoint respawns several packs: kill, reset, repeat."
+        }
+      ]
+    },
+    {
+      "id": "chaos",
+      "zone": "The Temple of Chaos",
+      "areaIds": [
+        "G3_10_Airlock",
+        "G3_10"
+      ],
+      "aliases": [
+        "The Trial of Chaos"
+      ],
+      "level": 38,
+      "note": "The alternative first ascendancy if you skipped the Sekhemas. It's also an option for later ascendancies.",
+      "items": [
+        {
+          "id": "trial",
+          "category": "trial",
+          "text": "Use the Chimeral Inscribed Ultimatum. Survive the encounters and the random boss, then use the Altar of Ascendancy.",
+          "reward": "2 Ascendancy Points",
+          "tags": [
+            "permanent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterways-2",
+      "zone": "The Matlan Waterways",
+      "areaIds": [
+        "G3_2_2"
+      ],
+      "level": 39,
+      "waypoint": true,
+      "note": "Return visit: after talking to Alva, go through to the Drowned City.",
+      "items": [
+        {
+          "id": "drowned",
+          "category": "mandatory",
+          "text": "Waypoint back here and enter the Drowned City"
+        }
+      ]
+    },
+    {
+      "id": "drowned",
+      "zone": "The Drowned City",
+      "areaIds": [
+        "G3_8"
+      ],
+      "level": 40,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "wps",
+          "category": "mandatory",
+          "text": "Find both the Molten Vault and Apex of Filth entrances and take their waypoints"
+        },
+        {
+          "id": "drown",
+          "category": "boss",
+          "text": "Watch out for the teal orbs: they cut your vision and kill you if you stay inside."
+        },
+        {
+          "id": "cellars",
+          "category": "optional",
+          "text": "Secret Gold Cellars"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Take the waypoint and the checkpoint. Follow the road to the Molten Vault, then keep following it to the Apex of Filth."
+        }
+      ]
+    },
+    {
+      "id": "vault",
+      "zone": "The Molten Vault",
+      "areaIds": [
+        "G3_9"
+      ],
+      "level": 41,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "mektul",
+          "category": "mandatory",
+          "text": "Kill Mektul, the Forgemaster and take the Hammer of Kamasa to Oswald",
+          "tags": [
+            "boss",
+            "bench"
+          ],
+          "detail": "Unlocks the Reforging Bench. You also get an Uncut Skill Gem (lv10)."
+        },
+        {
+          "id": "timer",
+          "category": "layout",
+          "text": "Timed (under 4 min, molten gold rises). Pull the lever, follow the flow, pull the Sluice Gate lever, then take the lift down."
+        },
+        {
+          "id": "reforge",
+          "category": "craft",
+          "text": "Reforging Bench: combine 3 unwanted items of the same type to reroll one"
+        }
+      ]
+    },
+    {
+      "id": "apex",
+      "zone": "Apex of Filth",
+      "areaIds": [
+        "G3_11"
+      ],
+      "level": 41,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "queen",
+          "category": "mandatory",
+          "text": "Kill the Queen of Filth and take the Temple Door Idol",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "queen-tip",
+          "category": "boss",
+          "text": "She moves a lot. Stay out of the cursed ground."
+        },
+        {
+          "id": "cauldron",
+          "category": "optional",
+          "text": "Cauldron Keeper: put mushrooms in the cauldron for flasks. He also sells caster gear.",
+          "tags": [
+            "flask"
+          ]
+        },
+        {
+          "id": "alva",
+          "category": "quest",
+          "text": "Don't port to town: go to the waypoint via the checkpoint, waypoint to the Drowned City and walk into the ziggurat to land next to Alva. She opens the Temple of Kopec."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "You enter an open square. If its exit is to the side, zig-zag back toward the entrance direction; if forward, turn whichever way it allows. Pass the hourglass shape and pick a side: if you reach a quarter of the zone with no boss, cross over. A Y-shaped tile marks the boss."
+        }
+      ]
+    },
+    {
+      "id": "kopec",
+      "zone": "Temple of Kopec",
+      "areaIds": [
+        "G3_12"
+      ],
+      "level": 42,
+      "waypoint": false,
+      "items": [
+        {
+          "id": "ketzuli",
+          "category": "mandatory",
+          "text": "Kill Ketzuli, High Priest of the Sun",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "ket-tip",
+          "category": "boss",
+          "text": "Fire damage. Stay out of the indoor sun or you build up burn stacks."
+        },
+        {
+          "id": "stairs",
+          "category": "layout",
+          "text": "Floor 1: the exit is usually straight across; if not, reset at the checkpoint and try right, then left. Floor 2: the exit is along the wall with a full block."
+        },
+        {
+          "id": "portal",
+          "category": "quest",
+          "text": "Alva raises the platform. Enter the time portal to Utzaal. You can port to town after she says \"Wait!\"."
+        }
+      ]
+    },
+    {
+      "id": "utzaal",
+      "zone": "Utzaal",
+      "areaIds": [
+        "G3_14"
+      ],
+      "level": 43,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "viper",
+          "category": "mandatory",
+          "text": "Kill Viper Napuatzi",
+          "tags": [
+            "boss"
+          ],
+          "detail": "Often the hardest fight of the act. Level up a bit first if needed."
+        },
+        {
+          "id": "heart",
+          "category": "mandatory",
+          "text": "Pick up the Sacrificial Heart (Vaal enemies drop it)"
+        },
+        {
+          "id": "eye",
+          "category": "boss",
+          "text": "Eye of Winter casters hit hard with cold. Bring a Sapphire charm or cold res."
+        },
+        {
+          "id": "statue",
+          "category": "optional",
+          "text": "Chaos Statue",
+          "reward": "Inscribed Ultimatum"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Follow the roads southeast, then northeast to Viper Napuatzi."
+        }
+      ]
+    },
+    {
+      "id": "aggorat",
+      "zone": "Aggorat",
+      "areaIds": [
+        "G3_16"
+      ],
+      "level": 44,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "heart",
+          "category": "mandatory",
+          "text": "Place the Sacrificial Heart on the altar and stab it with the Sacrificial Dagger",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ]
+        },
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Go on to the Black Chambers"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Leave the entry square whichever way it allows, then pass the hourglass shape. The sacrifice altar is usually behind the blocked side. Farm for the heart after the hourglass, not before."
+        }
+      ]
+    },
+    {
+      "id": "chambers",
+      "zone": "The Black Chambers",
+      "areaIds": [
+        "G3_17"
+      ],
+      "level": 45,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "doryani",
+          "category": "mandatory",
+          "text": "Kill Doryani, Royal Thaumaturge (Act 3 boss)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "dor-tip",
+          "category": "boss",
+          "text": "Three phases: below 75% he pilots a mech (Doryani's Triumph), and below 50% he flies."
+        },
+        {
+          "id": "town",
+          "category": "quest",
+          "text": "Port to town, talk to Doryani to trigger the Cataclysm, then talk to The Hooded One and Alva to sail to Kingsmarch"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The map splits: run it as a diamond (out, then in). Doryani is directly opposite the entrance."
+        }
+      ]
+    }
+  ]
+}

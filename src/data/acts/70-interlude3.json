@@ -1,0 +1,221 @@
+{
+  "id": "interlude3",
+  "name": "Interlude 3: Doryani's Contingency",
+  "short": "I3",
+  "order": 70,
+  "version": "0.5",
+  "sources": [
+    "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide",
+    "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points"
+  ],
+  "steps": [
+    {
+      "id": "town",
+      "zone": "The Glade",
+      "areaIds": [
+        "P3_Town"
+      ],
+      "kind": "town",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to The Hooded One, Delwyn, Doryani and Hilda"
+        }
+      ]
+    },
+    {
+      "id": "ashen",
+      "zone": "Ashen Forest",
+      "areaIds": [
+        "P3_1"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Go through to Kriar Village"
+        },
+        {
+          "id": "monument",
+          "category": "recommended",
+          "text": "Ancient Monument",
+          "reward": "Uncut Skill Gem (lv14)",
+          "tags": [
+            "gem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kriar",
+      "zone": "Kriar Village",
+      "areaIds": [
+        "P3_2"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "lythara",
+          "category": "mandatory",
+          "text": "Kill Lythara, the Wayward Spear and use the Gemcrust Skull",
+          "reward": "+40 Spirit + Uncut Spirit Gem",
+          "tags": [
+            "permanent",
+            "spirit",
+            "spirit-gem"
+          ]
+        },
+        {
+          "id": "tip",
+          "category": "boss",
+          "text": "A damage check. Kill the Azmeri wisps fast because they empower her. Upgrade your gear first."
+        }
+      ]
+    },
+    {
+      "id": "tarn",
+      "zone": "Glacial Tarn",
+      "level": 62,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "rakkar",
+          "category": "mandatory",
+          "text": "Kill Rakkar, the Frozen Talon (guards the way to Kriar Peaks)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "caves",
+          "category": "layout",
+          "text": "The Howling Caves entrance is in this zone."
+        }
+      ],
+      "verify": true
+    },
+    {
+      "id": "caves",
+      "zone": "Howling Caves",
+      "level": 62,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "yeti",
+          "category": "mandatory",
+          "text": "Kill The Abominable Yeti, loot the Icy Tusks and give them to Hilda",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive",
+            "boss"
+          ]
+        },
+        {
+          "id": "tip",
+          "category": "boss",
+          "text": "Fights much like Mighty Silverfist. Dodge-roll his charges and slams."
+        }
+      ],
+      "verify": true
+    },
+    {
+      "id": "peaks",
+      "zone": "Kriar Peaks",
+      "level": 63,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "madox",
+          "category": "recommended",
+          "text": "Talk to Elder Madox on a cliff top (spirits guide you)",
+          "reward": "Free unique (pick 1)",
+          "tags": [
+            "unique"
+          ]
+        },
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "The platform at the end takes you down to the Etched Ravine"
+        }
+      ],
+      "verify": true
+    },
+    {
+      "id": "ravine",
+      "zone": "Etched Ravine",
+      "level": 63,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "stormgore",
+          "category": "mandatory",
+          "text": "Kill Stormgore, the Guardian (guards the Cuachic Vault)",
+          "tags": [
+            "boss"
+          ]
+        }
+      ],
+      "verify": true
+    },
+    {
+      "id": "vault",
+      "zone": "The Cuachic Vault",
+      "level": 64,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "priests",
+          "category": "mandatory",
+          "text": "Kill Zolin, Blood Priest and Zelina, Blood Priestess, then summon and talk to Doryani",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "tip",
+          "category": "boss",
+          "text": "Physical and cold damage. A fairly easy fight."
+        }
+      ],
+      "verify": true
+    },
+    {
+      "id": "finale",
+      "zone": "Kingsmarch",
+      "areaIds": [
+        "G4_town"
+      ],
+      "kind": "town",
+      "note": "After all three Interludes.",
+      "items": [
+        {
+          "id": "hooded",
+          "category": "mandatory",
+          "text": "Talk to The Hooded One after finishing all Interludes",
+          "reward": "+2 Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ]
+        },
+        {
+          "id": "endgame",
+          "category": "quest",
+          "text": "Travel to Oriath to start the endgame (Atlas of Worlds)"
+        },
+        {
+          "id": "asc3",
+          "category": "trial",
+          "text": "Third and fourth ascendancies: higher-level Trial of the Sekhemas or Trial of Chaos in the endgame",
+          "verify": true
+        }
+      ]
+    }
+  ]
+}
