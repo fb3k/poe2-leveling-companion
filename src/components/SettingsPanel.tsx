@@ -219,6 +219,28 @@ export function SettingsPanel() {
         </div>
       </Section>
 
+      <Section title="Rewards, timer & deaths (Client.txt)">
+        <Toggle k="autoCheckRewards" label="Tick off permanent buffs when the log reports them" />
+        <Toggle k="trackTimer" label="Run timer with act splits" />
+        {s.trackTimer && (
+          <>
+            <Toggle k="autoStartTimer" label="Start the timer when a new character enters the first zone" />
+            <Slider
+              k="idlePauseMinutes"
+              label="Pause when the game is idle for"
+              min={0}
+              max={30}
+              step={1}
+              fmt={(v) => (v === 0 ? "never" : `${v} min`)}
+            />
+          </>
+        )}
+        <Toggle k="trackDeaths" label="Count deaths" />
+        <span className="hint">
+          The timer also pauses when the game closes, and resumes when you play again. A run's splits are compared with your fastest finished run.
+        </span>
+      </Section>
+
       <Section title="Global hotkeys" defaultOpen={false}>
         <Toggle k="hotkeysEnabled" label="Enable global hotkeys" />
         {(Object.keys(HOTKEY_LABELS) as HotkeyAction[]).map((a) => (

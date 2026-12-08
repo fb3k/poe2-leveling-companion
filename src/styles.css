@@ -653,3 +653,103 @@ hr {
 .preview.previous .zone {
   opacity: 0.6;
 }
+
+/* Run stats: timer, splits, deaths */
+.runstats-wrap {
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border);
+}
+.runstats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 1px var(--pad);
+  font-size: 0.85em;
+  font-variant-numeric: tabular-nums;
+}
+.timer-btn {
+  padding: 0 4px;
+  min-width: 1.6em;
+  font-size: 1.1em;
+  line-height: 1.2;
+}
+.deaths {
+  font-size: 1.05em;
+}
+.timer-btn:disabled {
+  opacity: 0.3;
+}
+.timer-total {
+  font-weight: 600;
+  color: var(--accent);
+}
+.timer-total.stopped {
+  color: var(--muted);
+}
+.timer-act,
+.timer-status {
+  color: var(--muted);
+}
+.timer-status {
+  font-style: italic;
+}
+.delta.ahead {
+  color: var(--good);
+}
+.delta.behind {
+  color: var(--must);
+}
+.deaths,
+.zone-deaths {
+  color: var(--muted);
+}
+.zone-time,
+.zone-deaths {
+  font-size: 0.78em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.splits {
+  padding: 2px var(--pad) 6px;
+  font-size: 0.85em;
+}
+.splits table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.splits th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--muted);
+}
+.splits td,
+.splits th {
+  padding: 1px 4px;
+}
+.splits tr.live td {
+  color: var(--accent);
+}
+.splits tr.total td {
+  border-top: 1px solid var(--border);
+  font-weight: 600;
+}
+.splits .btns {
+  margin-top: 4px;
+}
+
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  max-width: 90%;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  background: rgb(var(--bg-rgb));
+  color: var(--good);
+  font-size: 0.85em;
+  pointer-events: none;
+  z-index: 10;
+}

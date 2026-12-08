@@ -62,6 +62,11 @@ export const ItemSchema = z.object({
   tags: z.array(z.string()).optional(),
   /** Short reward text shown as a highlighted chip, e.g. "+30 Spirit". */
   reward: z.string().optional(),
+  /**
+   * Text of the Client.txt reward line ("has received …") that auto-checks this permanent item, matched as a
+   * case-insensitive substring. Only needed when the reward chip can't be matched automatically (see lib/rewards.ts).
+   */
+  logMatch: z.array(z.string().min(1)).optional(),
   /** Content not yet confirmed in game; shows a "?" marker. */
   verify: z.boolean().optional(),
 });

@@ -18,7 +18,7 @@ node scripts/simulate-log.mjs <fake Client.txt> [delayMs] [areaId...]   # fake l
 
 ## Architecture
 **Rust (`src-tauri/src/`)**
-- `log_watcher.rs`: polls `Client.txt` every 400 ms. It starts at EOF and re-reads from the start if the file shrinks. It parses three line types into `LogEvent` (`area` / `scene` / `level`). The regexes are anchored to the log line header (`PREFIX`) so chat or whisper text can't spoof events. Keep them anchored.
+- `log_watcher.rs`: polls `Client.txt` every 400 ms. It starts at EOF and re-reads from the start if the file shrinks. It parses `LogEvent`s: `area`, `scene`, `level`, `reward` (`has received …` / `You have received …`, `[Tag|Label]` markup stripped), `death` (`has been slain`), `gameClosed`, and a throttled `activity` (any new lines, at most every 20 s). The regexes are anchored to the log line header (`PREFIX`) so chat or whisper text can't spoof events. Keep them anchored.
 - `lib.rs`: Tauri commands (`detect_log_path`, `start_log_watch`, `stop_log_watch`, `read_text_file`, `write_text_file`, `read_content_dir`), the tray menu, and plugins (dialog, global-shortcut, window-state, opener). Events go to the frontend as `log-event`, `log-status` and `tray-action`.
 - Window permissions live in `src-tauri/capabilities/default.json`. Any new window or plugin API call needs a permission added there.
 
@@ -26,20 +26,24 @@ node scripts/simulate-log.mjs <fake Client.txt> [delayMs] [areaId...]   # fake l
 - `data/schema.ts`: the zod schema (Act → Step → Item), `CATEGORIES`/`CATEGORY_INFO`, `KNOWN_TAGS`, and `parseActs`/`lintActs` (invalid acts are dropped and reported, never crash).
 - `data/acts/*.json`: bundled content, auto-loaded through `import.meta.glob` and sorted by `order`. `data/index.ts` merges acts from the user's content folder on top; the same `id` overrides.
 - `lib/progression.ts`: `buildRoute` flattens acts into a route keyed `"<actId>/<stepId>"`. `matchArea` is the auto-progress policy: stay if already there; advance to the nearest match within `LOOKAHEAD`; towns only when they are the very next step; otherwise suggest (forward mode) or jump (anywhere mode). Area ID first, scene-name fallback when the route has no step with that ID.
+- `lib/rewards.ts`: auto-check policy for permanent buffs. `rewardKeys` turns a reward chip or a log line into canonical keys (`spirit:30`, `res-cold:10`, `passive:2`, …). `findRewardItem` picks the nearest unchecked permanent item in the current or previous act, preferring zones already visited. An item's `logMatch` overrides the keys; keyless items ("Permanent choice", "Choice of boon") take unreadable lines in the current act. Passive point rewards are logged as a pair (regular + weapon set): the weapon set line within `PAIR_WINDOW_MS` is skipped.
+- `lib/timer.ts`: pure run-timer functions (`RunTimer` on each run: committed `elapsedMs`, `resumedAt`, pause reason, `stepMs` per zone, `actStart` per act). `setStep` in the store calls `changeStep`, so act splits come from the first time a run enters an act.
 - `lib/filter.ts`: item visibility. `mandatory` is always shown; every other category has a toggle in `settings.show`. `layout` items are not checkable (`isCheckable`): no checkbox, skipped by "check next", and always listed first in a zone.
 - `lib/actions.ts`: shared actions for buttons, global hotkeys and the tray (next/prev, checkNext, view toggle, on-top, click-through).
 - `state/store.ts`: a zustand store persisted to localStorage (`poe2-companion`). It holds settings and runs (per-character progress; checkmarks keyed `"<stepKey>#<itemId>"`). `mergeSettings` fills in defaults for settings added later; add every new setting to `DEFAULT_SETTINGS`. `useLive` holds live, non-persisted state.
 - `state/content.ts`: the loaded acts, route and problems; `reload(dir)`.
+- `hooks/useRunTimer.ts`: commits a running timer every 30 s (a timer left running when the app closes is paused at load with reason `closed`), idle-pauses after `idlePauseMinutes` without log activity, finishes the run when the last step's mandatory items are checked, and clears toasts.
 - `hooks/useLogWatcher.ts` and `hooks/useWindowEffects.ts`: wire the backend events, hotkeys, always-on-top and click-through to the stores.
 - `ActBar` (below the title bar) sets `useLive.browseAct`. Compact view: it opens a zone picker for that act. Overview: it chooses the act listed. It resets to null when the player's act or the view changes.
 - Write effects with a block body (`useEffect(() => { … })`). WebView2's `scrollIntoView` returns a Promise, and an expression-bodied effect that returns it crashes React.
-- Components: `ActBar`, `CompactView`, `OverviewView`, `ZoneCard`, `ItemRow`, `RewardsSummary`, `SettingsPanel`, `TitleBar`. The window is frameless and transparent: `TitleBar` is the drag region, and the background alpha comes from the `--bg-alpha` CSS var.
+- `RunStats` (below the act bar): timer, current act split vs. the fastest finished run, deaths, and the splits table.
+- Components: `ActBar`, `RunStats`, `CompactView`, `OverviewView`, `ZoneCard`, `ItemRow`, `RewardsSummary`, `SettingsPanel`, `TitleBar`. The window is frameless and transparent: `TitleBar` is the drag region, and the background alpha comes from the `--bg-alpha` CSS var.
 
 ## Content rules
 - Format and workflow: see `CONTENT_GUIDE.md`. Step and item `id`s must stay stable, because saved checkmarks reference them.
 - Area IDs come from real `Client.txt` lines (`Generating level N area "G1_2"`). The Steam log is at `C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 2\logs\Client.txt`. Zones with unknown IDs leave `areaIds` empty and are marked `"verify": true`.
 - Mark anything unconfirmed for the current patch with `"verify": true` (shown as "?").
-- Items tagged `permanent` feed the per-act buff summary. The content test asserts campaign totals of 24 passive points and 100 spirit; update it if a patch changes these.
+- Items tagged `permanent` feed the per-act buff summary and are auto-checked from the log by their `reward` text. Give an item `logMatch` (substrings of the log line) when its reward can't be matched; `src/lib/rewards.test.ts` checks the key pairs. The content test asserts campaign totals of 24 passive points and 100 spirit; update it if a patch changes these.
 - To add a category: update `CATEGORIES` and `CATEGORY_INFO` in schema.ts and `DEFAULT_SETTINGS.show` in the store. The settings UI picks it up automatically.
 - Current sources: the Maxroll campaign and leveling guides (0.5/0.5.5) and the BoostMatch 0.5 checklist. Mobalytics blocks automated fetches.
 - Layout (`layout` category) tips for Acts 1–4 come from the "Campaign Layouts Quick & Dirty Tips PoE 2 1.0" video transcript (2026-12-07), with corrections from the user.

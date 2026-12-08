@@ -12,7 +12,7 @@ use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, LazyLock};
 use std::thread;
-use std::time::Duration;
+use std::time::{Duration, Instant};
 
 #[derive(Debug, Clone, PartialEq, Serialize)]
 #[serde(tag = "type", rename_all = "camelCase")]
@@ -26,6 +26,17 @@ pub enum LogEvent {
     /// `: Name (Class) is now level 22`
     #[serde(rename_all = "camelCase")]
     Level { character: String, class: String, level: u32 },
+    /// `: Name has received +30 to [Spirit|Spirit].` or `: You have received 2 Passive Skill Points.`
+    /// `text` has the `[Tag|Label]` markup reduced to its label and no trailing period.
+    #[serde(rename_all = "camelCase")]
+    Reward { character: Option<String>, text: String },
+    /// `: Name has been slain.`
+    #[serde(rename_all = "camelCase")]
+    Death { character: String },
+    /// `Closing game gracefully`
+    GameClosed,
+    /// New lines were written to the log (throttled), so the game is running.
+    Activity,
 }
 
 static AREA_RE: LazyLock<Regex> =
@@ -34,6 +45,19 @@ static SCENE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(&format!(r"{PREFIX}\[SCENE\] Set Source \[(.+)\]")).unwrap());
 static LEVEL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(&format!(r"{PREFIX}: (\S+) \(([^)]+)\) is now level (\d+)")).unwrap());
+
+static REWARD_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(&format!(r"{PREFIX}: (?:(\S+) has received |You have received )(.+?)\.?$")).unwrap()
+});
+static DEATH_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(&format!(r"{PREFIX}: (\S+) has been slain\.")).unwrap());
+static CLOSE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(&format!(r"{PREFIX}Closing game gracefully")).unwrap());
+/// `[Resistances|Cold Resistance]` → `Cold Resistance`, `[Charm]` → `Charm`.
+static MARKUP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[(?:[^\]|]*\|)?([^\]]*)\]").unwrap());
+
+/// Minimum time between two `Activity` events.
+const ACTIVITY_EVERY: Duration = Duration::from_secs(20);
 
 /// Every pattern is anchored to the start of the line's header (`<date> <time> <tick> <hex> [LEVEL Client N] `)
 /// so chat/whisper text containing these phrases can't spoof an event.
@@ -52,6 +76,18 @@ pub fn parse_line(line: &str) -> Option<LogEvent> {
             return None;
         }
         return Some(LogEvent::Scene { name });
+    }
+    if let Some(c) = DEATH_RE.captures(line) {
+        return Some(LogEvent::Death { character: c[1].to_string() });
+    }
+    if let Some(c) = REWARD_RE.captures(line) {
+        return Some(LogEvent::Reward {
+            character: c.get(1).map(|m| m.as_str().to_string()),
+            text: MARKUP_RE.replace_all(&c[2], "$1").into_owned(),
+        });
+    }
+    if CLOSE_RE.is_match(line) {
+        return Some(LogEvent::GameClosed);
     }
     if let Some(c) = LEVEL_RE.captures(line) {
         return Some(LogEvent::Level {
@@ -129,6 +165,7 @@ where
         let mut pos: Option<u64> = None; // None = not yet opened; seek to end first time
         let mut carry: Vec<u8> = Vec::new();
         let mut was_ok: Option<bool> = None;
+        let mut last_activity: Option<Instant> = None;
         while !stop_t.load(Ordering::Relaxed) {
             let result = (|| -> std::io::Result<()> {
                 let mut f = File::open(&path)?;
@@ -142,6 +179,10 @@ where
                     Some(p) => p,
                 };
                 if len > start {
+                    if last_activity.is_none_or(|t| t.elapsed() >= ACTIVITY_EVERY) {
+                        last_activity = Some(Instant::now());
+                        on_event(LogEvent::Activity);
+                    }
                     f.seek(SeekFrom::Start(start))?;
                     let mut chunk = Vec::with_capacity((len - start) as usize);
                     f.by_ref().take(len - start).read_to_end(&mut chunk)?;
@@ -204,6 +245,35 @@ mod tests {
     }
 
     #[test]
+    fn parses_rewards_and_strips_markup() {
+        let r = |line: &str| parse_line(&format!("2026/12/04 23:08:05 563775656 3ef23348 [INFO Client 14908] : {line}"));
+        let ev = |c: Option<&str>, t: &str| Some(LogEvent::Reward { character: c.map(Into::into), text: t.into() });
+        assert_eq!(r("Exile has received +30 to [Spirit|Spirit]."), ev(Some("Exile"), "+30 to Spirit"));
+        assert_eq!(r("Exile has received +1 [Charm] Slot."), ev(Some("Exile"), "+1 Charm Slot"));
+        assert_eq!(
+            r("Exile has received 30% increased Global [Armour], [Evasion] and [EnergyShield|Energy Shield]."),
+            ev(Some("Exile"), "30% increased Global Armour, Evasion and Energy Shield")
+        );
+        assert_eq!(
+            r("You have received 2 Weapon Set Passive Skill Points."),
+            ev(None, "2 Weapon Set Passive Skill Points")
+        );
+    }
+
+    #[test]
+    fn parses_death_and_close() {
+        let l = "2026/12/03 18:58:29 462399953 3ef23348 [INFO Client 33776] : Exile has been slain.";
+        assert_eq!(parse_line(l), Some(LogEvent::Death { character: "Exile".into() }));
+        let l = "2026/12/05 23:48:56 652626671 a1e41499 [INFO Client 14212] Closing game gracefully";
+        assert_eq!(parse_line(l), Some(LogEvent::GameClosed));
+        // Chat can't fake a death or a reward.
+        let l = "2026/12/03 18:58:29 1 3e [INFO Client 1] #Troll: : Exile has been slain.";
+        assert_eq!(parse_line(l), None);
+        let l = "2026/12/03 18:58:29 1 3e [INFO Client 1] @From Troll: : You have received 2 Passive Skill Points.";
+        assert_eq!(parse_line(l), None);
+    }
+
+    #[test]
     fn drains_partial_lines() {
         let mut b = b"one\r\ntwo\nthr".to_vec();
         assert_eq!(drain_lines(&mut b), vec!["one", "two"]);
@@ -219,7 +289,15 @@ mod tests {
         let p = dir.join("Client.txt");
         std::fs::write(&p, "old history line\n").unwrap();
         let (tx, rx) = mpsc::channel();
-        let h = spawn(p.to_string_lossy().into_owned(), move |e| { let _ = tx.send(e); }, |_, _| {});
+        let h = spawn(
+            p.to_string_lossy().into_owned(),
+            move |e| {
+                if e != LogEvent::Activity {
+                    let _ = tx.send(e);
+                }
+            },
+            |_, _| {},
+        );
         thread::sleep(Duration::from_millis(600));
         let mut f = std::fs::OpenOptions::new().append(true).open(&p).unwrap();
         writeln!(f, r#"2026/01/01 00:00:00 1 ab [DEBUG Client 1] Generating level 1 area "G1_1" with seed 1"#).unwrap();

@@ -2,6 +2,7 @@ import { useStore, useActiveRun, useLive } from "../state/store";
 import { isCheckable, visibleItems } from "../lib/filter";
 import { itemKey, type RouteStep } from "../lib/progression";
 import { ItemRow } from "./ItemRow";
+import { formatMs } from "../lib/timer";
 
 interface Props {
   rs: RouteStep;
@@ -43,6 +44,16 @@ export function ZoneCard({ rs, current, collapsed, onSelect }: Props) {
         {zoneLevel && <span className="lvl">lv {zoneLevel}</span>}
         {settings.showVerifyMarks && step.verify && <span className="verify" title="Zone details not yet verified">?</span>}
         {collapsed && mandatoryLeft > 0 && <span className="count">{mandatoryLeft} must</span>}
+        {settings.trackTimer && !current && (run.timer?.stepMs[rs.key] ?? 0) >= 1000 && (
+          <span className="zone-time" title="Time spent here this run">
+            {formatMs(run.timer!.stepMs[rs.key])}
+          </span>
+        )}
+        {settings.trackDeaths && (run.deaths?.[rs.key] ?? 0) > 0 && (
+          <span className="zone-deaths" title="Deaths here this run">
+            ☠ {run.deaths![rs.key]}
+          </span>
+        )}
       </header>
       {levelWarn && <div className="level-warn">{levelWarn} (you: {run.charLevel})</div>}
       {!collapsed && (

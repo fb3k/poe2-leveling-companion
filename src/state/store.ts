@@ -2,8 +2,18 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { ToggleCategory } from "../data/schema";
 import type { ProgressMode } from "../lib/progression";
+import * as timer from "../lib/timer";
+import type { RunTimer } from "../lib/timer";
 
-export type HotkeyAction = "next" | "prev" | "toggleView" | "toggleOnTop" | "checkNext" | "toggleClickThrough" | "toggleVisible";
+export type HotkeyAction =
+  | "next"
+  | "prev"
+  | "toggleView"
+  | "toggleOnTop"
+  | "checkNext"
+  | "toggleClickThrough"
+  | "toggleVisible"
+  | "toggleTimer";
 
 export const HOTKEY_LABELS: Record<HotkeyAction, string> = {
   next: "Next zone",
@@ -13,6 +23,7 @@ export const HOTKEY_LABELS: Record<HotkeyAction, string> = {
   toggleOnTop: "Toggle always on top",
   toggleClickThrough: "Toggle click-through",
   toggleVisible: "Show / hide window",
+  toggleTimer: "Start / pause run timer",
 };
 
 export interface Settings {
@@ -41,6 +52,15 @@ export interface Settings {
   logPath: string;
   progressMode: ProgressMode;
   trackLevel: boolean;
+  /** Tick permanent buffs off when Client.txt reports them ("has received …"). */
+  autoCheckRewards: boolean;
+  /** Run timer with act splits. */
+  trackTimer: boolean;
+  /** Start the timer when the character enters the first zone of the route. */
+  autoStartTimer: boolean;
+  /** Pause the timer after this many minutes without new log lines (0 = never). */
+  idlePauseMinutes: number;
+  trackDeaths: boolean;
   // content
   contentDir: string;
   // hotkeys
@@ -80,6 +100,11 @@ export const DEFAULT_SETTINGS: Settings = {
   logPath: "",
   progressMode: "forward",
   trackLevel: true,
+  autoCheckRewards: true,
+  trackTimer: true,
+  autoStartTimer: true,
+  idlePauseMinutes: 10,
+  trackDeaths: true,
   contentDir: "",
   hotkeysEnabled: true,
   hotkeys: {
@@ -90,6 +115,7 @@ export const DEFAULT_SETTINGS: Settings = {
     toggleOnTop: "CommandOrControl+Alt+T",
     toggleClickThrough: "CommandOrControl+Alt+X",
     toggleVisible: "CommandOrControl+Alt+H",
+    toggleTimer: "CommandOrControl+Alt+P",
   },
 };
 
@@ -102,6 +128,10 @@ export interface Run {
   charClass?: string;
   charLevel?: number;
   createdAt: number;
+  /** Absent until the timer is started. */
+  timer?: RunTimer;
+  /** Deaths per route step key. */
+  deaths?: Record<string, number>;
 }
 
 const newRun = (name: string): Run => ({
@@ -132,6 +162,10 @@ interface Actions {
   deleteRun: (id: string) => void;
   resetRun: () => void;
   importState: (s: Partial<PersistedState>) => void;
+  /** Applies a timer change to the active run. `fn` receives the run's timer (undefined if not started). */
+  updateTimer: (fn: (t: RunTimer | undefined, run: Run) => RunTimer | undefined) => void;
+  /** Counts a death in the given route step. */
+  addDeath: (stepKey: string) => void;
 }
 
 const firstRun = newRun("Run 1");
@@ -150,7 +184,12 @@ export const useStore = create<PersistedState & Actions>()(
         setHotkey: (action, accel) =>
           set((s) => ({ settings: { ...s.settings, hotkeys: { ...s.settings.hotkeys, [action]: accel } } })),
         resetSettings: () => set({ settings: DEFAULT_SETTINGS }),
-        setStep: (stepKey) => patchActive((r) => ({ ...r, stepKey })),
+        setStep: (stepKey) =>
+          patchActive((r) =>
+            r.stepKey === stepKey
+              ? r
+              : { ...r, stepKey, timer: r.timer && timer.changeStep(r.timer, r.stepKey, stepKey, Date.now()) },
+          ),
         toggleChecked: (k) =>
           patchActive((r) => {
             const checked = { ...r.checked };
@@ -180,7 +219,10 @@ export const useStore = create<PersistedState & Actions>()(
             if (runs.length === 0) runs.push(newRun("Run 1"));
             return { runs, activeRunId: runs.some((r) => r.id === s.activeRunId) ? s.activeRunId : runs[0].id };
           }),
-        resetRun: () => patchActive((r) => ({ ...r, stepKey: null, checked: {}, charLevel: undefined })),
+        resetRun: () =>
+          patchActive((r) => ({ ...r, stepKey: null, checked: {}, charLevel: undefined, timer: undefined, deaths: undefined })),
+        updateTimer: (fn) => patchActive((r) => ({ ...r, timer: fn(r.timer, r) })),
+        addDeath: (k) => patchActive((r) => ({ ...r, deaths: { ...r.deaths, [k]: (r.deaths?.[k] ?? 0) + 1 } })),
         importState: (imp) =>
           set((s) => {
             const runs = Array.isArray(imp.runs) && imp.runs.length ? imp.runs : s.runs;
@@ -199,7 +241,12 @@ export const useStore = create<PersistedState & Actions>()(
       // New settings added in later versions get their defaults.
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<PersistedState>;
-        return { ...current, ...p, settings: mergeSettings(p.settings ?? {}) };
+        // A timer still running from the last session was stopped by closing the app: its time up to the last
+        // periodic commit is kept, and it resumes when the game is played again.
+        const runs = p.runs?.map((r) =>
+          r.timer?.resumedAt != null ? { ...r, timer: { ...r.timer, resumedAt: null, paused: "closed" as const } } : r,
+        );
+        return { ...current, ...p, ...(runs ? { runs } : {}), settings: mergeSettings(p.settings ?? {}) };
       },
     },
   ),
@@ -225,6 +272,10 @@ interface LiveState {
   settingsOpen: boolean;
   /** Act picked in the act bar (null = follow the current act). */
   browseAct: string | null;
+  /** Wall-clock time of the last new Client.txt lines (for the timer's idle pause). */
+  lastActivity: number | null;
+  /** Short message shown briefly at the bottom, e.g. when a reward is ticked off from the log. */
+  toast: string | null;
   set: (p: Partial<Omit<LiveState, "set">>) => void;
 }
 
@@ -235,5 +286,7 @@ export const useLive = create<LiveState>((set) => ({
   clickThrough: false,
   settingsOpen: false,
   browseAct: null,
+  lastActivity: null,
+  toast: null,
   set: (p) => set(p),
 }));

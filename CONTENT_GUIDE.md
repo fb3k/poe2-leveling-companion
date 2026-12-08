@@ -40,6 +40,7 @@ The quickest way to fix a built-in act is to copy its file into your content fol
           "detail": "Optional longer text, shown when the item is clicked",
           "reward": "+2 Passive Points",   // optional highlighted chip
           "tags": ["permanent", "passive"], // "permanent" lists the item in the buff summary
+          "logMatch": ["Movement Speed"],   // optional: log text that auto-checks this permanent item (see below)
           "verify": true
         }
       ]
@@ -65,6 +66,9 @@ The quickest way to fix a built-in act is to copy its file into your content fol
 
 ### Tags
 `permanent`, `choice`, `passive`, `spirit`, `resist`, `life`, `mana`, `attribute`, `charm`, `gem`, `support`, `spirit-gem`, `currency`, `unique`, `gear`, `flask`, `bench`. Any other string is allowed too. Only `permanent` changes behaviour: it puts the item in the per-act buff summary. `choice` shows a badge.
+
+### Auto-checking permanent buffs
+When Client.txt reports a buff (`: Name has received +30 to [Spirit|Spirit].`), the app ticks off the nearest unchecked `permanent` item whose `reward` matches. Passive points, spirit, single resists, flat and % life or mana, charm slots, flask recovery and attributes are recognised from the reward text, so most items need nothing extra. For anything else, add `logMatch`: one or more case-insensitive pieces of the log text (markup removed, e.g. `"Elemental Ailment Threshold"`). A permanent item with neither a recognised reward nor `logMatch` (e.g. "Permanent choice") takes any unrecognised buff line in its act.
 
 ### A zone visited twice
 Add it as two steps with different `id`s (e.g. `grelwood`, `grelwood-2`) and the same `areaIds`. Auto-progress always picks the nearest matching step ahead of you.

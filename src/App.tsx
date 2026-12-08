@@ -8,15 +8,18 @@ import { CompactView } from "./components/CompactView";
 import { OverviewView } from "./components/OverviewView";
 import { SettingsPanel } from "./components/SettingsPanel";
 import { ActBar } from "./components/ActBar";
+import { RunStats } from "./components/RunStats";
+import { useRunTimer } from "./hooks/useRunTimer";
 import "./styles.css";
 
 export default function App() {
   useLogWatcher();
   useWindowEffects();
+  useRunTimer();
   const s = useStore((st) => st.settings);
   const run = useActiveRun();
   const route = useContent((c) => c.route);
-  const { settingsOpen, clickThrough } = useLive();
+  const { settingsOpen, clickThrough, toast } = useLive();
   const cur = route[stepIndex(route, run.stepKey)];
 
   const style = {
@@ -30,7 +33,9 @@ export default function App() {
     <div className={`app theme-${s.theme} density-${s.density} view-${s.view} ${clickThrough ? "click-through" : ""}`} style={style}>
       <TitleBar title={cur?.act.name ?? "POE2 Leveling Companion"} subtitle={subtitle} />
       {!settingsOpen && (s.showActBar || s.view === "overview") && <ActBar />}
+      {!settingsOpen && <RunStats />}
       <main className="content">{settingsOpen ? <SettingsPanel /> : s.view === "compact" ? <CompactView /> : <OverviewView />}</main>
+      {toast && <div className="toast">{toast}</div>}
       {inTauri && (
         <div className="resize-grip" onMouseDown={(e) => { e.preventDefault(); getCurrentWindow().startResizeDragging("SouthEast"); }} title="Resize" />
       )}

@@ -3,6 +3,7 @@ import { useStore, useLive, type HotkeyAction } from "../state/store";
 import { useContent, stepIndex } from "../state/content";
 import { isCheckable, visibleItems } from "./filter";
 import { itemKey } from "./progression";
+import * as timer from "./timer";
 
 /** Shared actions, used by buttons, global hotkeys and the tray menu. */
 
@@ -71,7 +72,37 @@ export async function toggleVisible() {
   }
 }
 
+/** Key of the step the active run is on (the route's first step if unset). */
+export function currentStepKey(): string | null {
+  const { route } = useContent.getState();
+  return route[stepIndex(route, activeRun().stepKey)]?.key ?? null;
+}
+
+/** Starts the timer if it hasn't been started, otherwise pauses or resumes it. A finished run is left alone. */
+export function toggleTimer() {
+  if (!useStore.getState().settings.trackTimer) return;
+  const now = Date.now();
+  const key = currentStepKey();
+  // A fresh run has no step yet; pin it so the first zone's time is counted.
+  if (key && !activeRun().stepKey) useStore.getState().setStep(key);
+  useStore.getState().updateTimer((t) => {
+    if (!t) return timer.startTimer(now, key);
+    if (t.finished) return t;
+    return timer.isRunning(t) ? timer.pause(t, key, "user", now) : timer.resume(t, now);
+  });
+}
+
+export function finishTimer() {
+  const key = currentStepKey();
+  useStore.getState().updateTimer((t) => t && timer.finish(t, key, Date.now()));
+}
+
+export function resetTimer() {
+  useStore.getState().updateTimer(() => undefined);
+}
+
 export const HOTKEY_ACTIONS: Record<HotkeyAction, () => void> = {
+  toggleTimer,
   next: () => step(1),
   prev: () => step(-1),
   checkNext,
