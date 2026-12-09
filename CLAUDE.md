@@ -16,6 +16,8 @@ node scripts/simulate-log.mjs <fake Client.txt> [delayMs] [areaId...]   # fake l
 ```
 `npm run dev` alone runs the UI in a browser. Tauri APIs are guarded by `inTauri` (src/hooks/useWindowEffects.ts), so the UI renders without the backend.
 
+**Rebuild the app after every change.** The user runs the release build at `src-tauri/target/release/poe2-companion.exe`; it isn't installed. After any code or content change, once the tests pass, run `npm run tauri build` so that exe is up to date. Tell the user to restart the app if it's open.
+
 ## Architecture
 **Rust (`src-tauri/src/`)**
 - `log_watcher.rs`: polls `Client.txt` every 400 ms. It starts at EOF and re-reads from the start if the file shrinks. It parses `LogEvent`s: `area`, `scene`, `level`, `reward` (`has received …` / `You have received …`, `[Tag|Label]` markup stripped), `death` (`has been slain`), `gameClosed`, and a throttled `activity` (any new lines, at most every 20 s). The regexes are anchored to the log line header (`PREFIX`) so chat or whisper text can't spoof events. Keep them anchored.
@@ -29,7 +31,7 @@ node scripts/simulate-log.mjs <fake Client.txt> [delayMs] [areaId...]   # fake l
 - `lib/rewards.ts`: auto-check policy for permanent buffs. `rewardKeys` turns a reward chip or a log line into canonical keys (`spirit:30`, `res-cold:10`, `passive:2`, …). `findRewardItem` picks the nearest unchecked permanent item in the current or previous act, preferring zones already visited. An item's `logMatch` overrides the keys; keyless items ("Permanent choice", "Choice of boon") take unreadable lines in the current act. Passive point rewards are logged as a pair (regular + weapon set): the weapon set line within `PAIR_WINDOW_MS` is skipped.
 - `lib/timer.ts`: pure run-timer functions (`RunTimer` on each run: committed `elapsedMs`, `resumedAt`, pause reason, `stepMs` per zone, `actStart` per act). `setStep` in the store calls `changeStep`, so act splits come from the first time a run enters an act.
 - `lib/filter.ts`: item visibility. `mandatory` is always shown; every other category has a toggle in `settings.show`. `layout` items are not checkable (`isCheckable`): no checkbox, skipped by "check next", and always listed first in a zone.
-- `lib/actions.ts`: shared actions for buttons, global hotkeys and the tray (next/prev, checkNext, view toggle, on-top, click-through).
+- `lib/actions.ts`: shared actions for buttons, global hotkeys and the tray (next/prev, checkNext, view toggle, on-top, click-through, timer, and `confirmResetRun`: the title bar's ↺ button, which asks first, then starts the run over as a level 1 character at the first zone with no checkmarks, timer, deaths or character binding).
 - `state/store.ts`: a zustand store persisted to localStorage (`poe2-companion`). It holds settings and runs (per-character progress; checkmarks keyed `"<stepKey>#<itemId>"`). `mergeSettings` fills in defaults for settings added later; add every new setting to `DEFAULT_SETTINGS`. `useLive` holds live, non-persisted state.
 - `state/content.ts`: the loaded acts, route and problems; `reload(dir)`.
 - `hooks/useRunTimer.ts`: commits a running timer every 30 s (a timer left running when the app closes is paused at load with reason `closed`), idle-pauses after `idlePauseMinutes` without log activity, finishes the run when the last step's mandatory items are checked, and clears toasts.

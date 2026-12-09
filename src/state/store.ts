@@ -220,7 +220,13 @@ export const useStore = create<PersistedState & Actions>()(
             return { runs, activeRunId: runs.some((r) => r.id === s.activeRunId) ? s.activeRunId : runs[0].id };
           }),
         resetRun: () =>
-          patchActive((r) => ({ ...r, stepKey: null, checked: {}, charLevel: undefined, timer: undefined, deaths: undefined })),
+          // A fresh level-1 character at the first zone. The character binding is cleared too, so the next
+          // character seen in the log (likely a new one) is picked up.
+          patchActive((r) => ({
+            ...newRun(r.name),
+            id: r.id,
+            charLevel: 1,
+          })),
         updateTimer: (fn) => patchActive((r) => ({ ...r, timer: fn(r.timer, r) })),
         addDeath: (k) => patchActive((r) => ({ ...r, deaths: { ...r.deaths, [k]: (r.deaths?.[k] ?? 0) + 1 } })),
         importState: (imp) =>

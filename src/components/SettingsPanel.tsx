@@ -5,6 +5,7 @@ import { useStore, useLive, useActiveRun, HOTKEY_LABELS, type HotkeyAction, type
 import { useContent } from "../state/content";
 import { CATEGORY_INFO, type ToggleCategory } from "../data/schema";
 import { inTauri } from "../hooks/useWindowEffects";
+import { confirmResetRun } from "../lib/actions";
 
 function Section({ title, children, defaultOpen = true }: { title: string; children: ReactNode; defaultOpen?: boolean }) {
   const [openS, setOpen] = useState(defaultOpen);
@@ -276,7 +277,7 @@ export function SettingsPanel() {
         )}
         <div className="btns">
           <button onClick={() => st.addRun(`Run ${st.runs.length + 1}`)}>New run</button>
-          <button onClick={() => confirm("Clear all progress and checkmarks for this run?") && st.resetRun()}>Reset run</button>
+          <button onClick={confirmResetRun}>Reset run</button>
           <button onClick={() => confirm(`Delete "${run.name}"?`) && st.deleteRun(run.id)}>Delete run</button>
         </div>
       </Section>

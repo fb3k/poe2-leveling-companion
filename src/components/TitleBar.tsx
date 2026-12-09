@@ -1,6 +1,6 @@
 import { getCurrentWindow } from "@tauri-apps/api/window";
 import { useStore, useLive } from "../state/store";
-import { step, toggleOnTop, toggleView } from "../lib/actions";
+import { confirmResetRun, step, toggleOnTop, toggleView } from "../lib/actions";
 import { inTauri } from "../hooks/useWindowEffects";
 
 export function TitleBar({ title, subtitle }: { title: string; subtitle?: string }) {
@@ -35,6 +35,9 @@ export function TitleBar({ title, subtitle }: { title: string; subtitle?: string
       </button>
       <button className="tb" title={s.view === "compact" ? "Act overview" : "Compact view"} onClick={toggleView}>
         {s.view === "compact" ? "☰" : "▭"}
+      </button>
+      <button className="tb" title="Reset run (start over at level 1)" onClick={confirmResetRun}>
+        ↺
       </button>
       <button className={`tb ${s.alwaysOnTop ? "on" : ""}`} title="Always on top" onClick={toggleOnTop}>
         📌

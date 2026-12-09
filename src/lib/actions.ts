@@ -101,6 +101,16 @@ export function resetTimer() {
   useStore.getState().updateTimer(() => undefined);
 }
 
+/** Asks first, then starts the active run over: level 1 at the first zone, no checkmarks, timer or deaths. */
+export function confirmResetRun() {
+  const ok = confirm(
+    "Reset this run?\n\nThis clears all checkmarks, the timer, splits and deaths, and puts you back at the first zone as a level 1 character. It can't be undone.",
+  );
+  if (!ok) return;
+  useStore.getState().resetRun();
+  useLive.getState().set({ browseAct: null, toast: null });
+}
+
 export const HOTKEY_ACTIONS: Record<HotkeyAction, () => void> = {
   toggleTimer,
   next: () => step(1),
