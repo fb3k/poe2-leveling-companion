@@ -181,7 +181,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Lesser Ward Rune",
           "tags": [
             "rune"
@@ -276,7 +276,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Skill Gem (lv3)",
           "tags": [
             "gem"
@@ -349,7 +349,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Artificer's Orb",
           "tags": [
             "currency"
@@ -387,7 +387,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Regal Orb",
           "tags": [
             "currency"
@@ -475,7 +475,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Exalted Orb",
           "tags": [
             "currency"
@@ -529,7 +529,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Support Gem (lv1)",
           "tags": [
             "support"
@@ -622,7 +622,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Runic Alloy",
           "tags": [
             "currency"
@@ -666,7 +666,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Skill Gem (lv5)",
           "tags": [
             "gem"
@@ -724,7 +724,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Orb of Alchemy",
           "tags": [
             "currency"

@@ -57,7 +57,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Spirit Gem (lv5)",
           "tags": [
             "spirit-gem"
@@ -163,7 +163,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Exalted Orb",
           "tags": [
             "currency"
@@ -253,7 +253,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Gemcutter's Prism",
           "tags": [
             "currency"
@@ -334,7 +334,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Lesser Jeweller's Orb",
           "tags": [
             "currency"
@@ -648,7 +648,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Support Gem (lv2)",
           "tags": [
             "support"

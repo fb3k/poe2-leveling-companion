@@ -129,7 +129,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Support Gem (lv3)",
           "tags": [
             "support"
@@ -165,7 +165,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Skill Gem (lv9)",
           "tags": [
             "gem"
@@ -278,7 +278,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Artificer's Orb",
           "tags": [
             "currency"
@@ -387,7 +387,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Spirit Gem (lv10)",
           "tags": [
             "spirit-gem"
@@ -514,7 +514,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Medved's Crest of the Circle",
           "tags": [
             "unique"
@@ -630,7 +630,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Spirit Gem (lv11)",
           "tags": [
             "spirit-gem"
@@ -711,7 +711,7 @@
         {
           "id": "league",
           "category": "league",
-          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "text": "Complete the League Mechanic (first time only)",
           "reward": "Uncut Skill Gem (lv11)",
           "tags": [
             "gem"
