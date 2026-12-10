@@ -14,6 +14,7 @@ export const CATEGORIES = [
   "trial", // ascendancy trial reminders
   "vendor", // vendor / shopping reminders
   "craft", // crafting & currency tips
+  "league", // guaranteed one-time rewards for doing the current league mechanic in a zone
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
 export type ToggleCategory = Exclude<Category, "mandatory">;
@@ -28,6 +29,11 @@ export const CATEGORY_INFO: Record<Category, { label: string; short: string; des
   trial: { label: "Ascendancy trials", short: "A", description: "When and how to do the ascendancy trials." },
   vendor: { label: "Vendor reminders", short: "$", description: "Check vendors for key items (boots, gems, resists)." },
   craft: { label: "Crafting & currency tips", short: "C", description: "Benches, currency use, crafting reminders." },
+  league: {
+    label: "League mechanic rewards",
+    short: "L",
+    description: "Guaranteed one-time rewards (gems, currency) for completing the league mechanic in a zone.",
+  },
 };
 
 /** Tags add badges and drive the rewards summary. Unknown tags are allowed (shown as plain badges). */
@@ -45,6 +51,7 @@ export const KNOWN_TAGS = {
   support: "Support gem",
   "spirit-gem": "Spirit gem",
   currency: "Currency",
+  rune: "Rune",
   unique: "Unique",
   gear: "Gear",
   flask: "Flask",

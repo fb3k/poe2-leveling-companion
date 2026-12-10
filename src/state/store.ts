@@ -78,6 +78,7 @@ export const DEFAULT_SETTINGS: Settings = {
     trial: true,
     vendor: true,
     craft: false,
+    league: true,
   },
   showWaypoint: true,
   showLevelWarning: true,

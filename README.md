@@ -5,7 +5,7 @@ A small always-on-top overlay that walks you through the Path of Exile 2 campaig
 ## Features
 - **Compact overlay**: the current zone's checklist, the next few zones, and (optionally) the last few zones, so you can flip back to one you just cleared. **Act overview**: every zone in the act, with the current one highlighted. Switch with ☰ or a hotkey.
 - **Act bar**: one button per act along the top. In the compact view, a button opens that act's zone list so you can jump to any zone. In the overview, it picks which act is listed.
-- **Detail toggles**: mandatory objectives and permanent buffs are always shown. Boss tips, navigation, recommended and other side objectives, quest reminders, ascendancy trials, vendor reminders and crafting tips each have their own toggle.
+- **Detail toggles**: mandatory objectives and permanent buffs are always shown. Boss tips, navigation, recommended and other side objectives, quest reminders, ascendancy trials, vendor reminders, crafting tips and league mechanic rewards (the guaranteed gem or currency for doing the league mechanic in a zone) each have their own toggle.
 - **Auto-progress**: tails `Client.txt` (`Generating level … area "G1_2"`) and moves to the matching zone. Towns only advance the route when they are the next step, so porting to town doesn't jump you around. Backtracking asks first (or jumps, if you choose that).
 - **Level tracking**: reads `is now level N` and warns when you are over- or under-levelled for the zone.
 - **Permanent-buff summary** for each act (passive points, spirit, resists and so on). Buffs **tick themselves off** when the log reports them (`has received +30 to Spirit`).

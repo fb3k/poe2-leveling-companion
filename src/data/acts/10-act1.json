@@ -177,6 +177,15 @@
           "id": "diamond",
           "category": "layout",
           "text": "The four points of interest form a rough diamond. Once you've found them, the overworld map shows which way the Red Vale is."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Lesser Ward Rune",
+          "tags": [
+            "rune"
+          ]
         }
       ]
     },
@@ -263,6 +272,15 @@
           "id": "nav",
           "category": "layout",
           "text": "The path pushes you forward but can spiral, dead-end or put the exit behind you. Keep moving wherever it lets you and skip fights."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Uncut Skill Gem (lv3)",
+          "tags": [
+            "gem"
+          ]
         }
       ]
     },
@@ -327,6 +345,15 @@
           "id": "nav",
           "category": "layout",
           "text": "The zone splits. Check both sides: one often has the support gem event."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Artificer's Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -356,6 +383,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Find the round \"wheel\" tile in the center. Draven is usually on the far side; if not, he's in a corner along the shorter wall."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Regal Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -435,6 +471,15 @@
           "id": "order",
           "category": "quest",
           "text": "Find the Freythorn entrance and do Freythorn before Ogham Farmlands"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -480,6 +525,15 @@
           "id": "una-flasks",
           "category": "vendor",
           "text": "While in town: check Una for better flasks"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Uncut Support Gem (lv1)",
+          "tags": [
+            "support"
+          ]
         }
       ]
     },
@@ -564,6 +618,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Follow the road to the blacksmith (Renly's tools), then check the overworld map for the exit direction. It's sometimes wrong."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Runic Alloy",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -599,6 +662,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hug a wall. One direction is a dead end, and the path often makes a U-turn."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Uncut Skill Gem (lv5)",
+          "tags": [
+            "gem"
+          ]
         }
       ]
     },
@@ -648,6 +720,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Floors 1 and 2 run in opposite directions (e.g. southwest, then northeast); floor 3 needs exploring. Where a hallway splits in two, take the single hallway. Count Geonor is on the northwest edge: you enter his arena from the southeast."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Orb of Alchemy",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     }

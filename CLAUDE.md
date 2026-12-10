@@ -48,6 +48,7 @@ node scripts/simulate-log.mjs <fake Client.txt> [delayMs] [areaId...]   # fake l
 - Items tagged `permanent` feed the per-act buff summary and are auto-checked from the log by their `reward` text. Give an item `logMatch` (substrings of the log line) when its reward can't be matched; `src/lib/rewards.test.ts` checks the key pairs. The content test asserts campaign totals of 24 passive points and 100 spirit; update it if a patch changes these.
 - To add a category: update `CATEGORIES` and `CATEGORY_INFO` in schema.ts and `DEFAULT_SETTINGS.show` in the store. The settings UI picks it up automatically.
 - Current sources: the Maxroll campaign and leveling guides (0.5/0.5.5) and the BoostMatch 0.5 checklist. Mobalytics blocks automated fetches.
+- League mechanic rewards (`league` category, item id `league`) are the 0.5 Runes of Aldur "Bonus Rewards" from the Maxroll Campaign League Mechanic Rewards Cheat Sheet (0.5.4): one guaranteed reward per listed zone, first completion only. Older lists from Mobalytics or VULKK name other zones (e.g. Red Vale, Ogham Farmlands); they appear to be the 0.4 rewards (VULKK's list predates 0.5), so don't use them. When a new league or 1.0 changes the mechanic, replace every `league` item.
 - Layout (`layout` category) tips for Acts 1–4 come from the "Campaign Layouts Quick & Dirty Tips PoE 2 1.0" video transcript (2026-12-07), with corrections from the user.
 
 ## Unverified content ("?" markers)

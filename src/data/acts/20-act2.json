@@ -53,6 +53,15 @@
           "tags": [
             "support"
           ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Uncut Spirit Gem (lv5)",
+          "tags": [
+            "spirit-gem"
+          ]
         }
       ]
     },
@@ -150,6 +159,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Diamond-shaped; Rudja is usually at the top. After the first checkpoint, hug the left edge (dead ends are in the middle) and follow the rails northeast. The boss tile is round with junk on the floor."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -231,6 +249,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Linear. Don't wait for Asala at the first gate. At the checkpoint by the second gate, reset to bring her to you."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Gemcutter's Prism",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -303,6 +330,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hug a wall to find the Bone Pits and the Lightless Passage. The Abyss here is good XP."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Lesser Jeweller's Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -608,6 +644,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hug any wall."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Uncut Support Gem (lv2)",
+          "tags": [
+            "support"
+          ]
         }
       ]
     },

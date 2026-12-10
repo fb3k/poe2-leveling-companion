@@ -69,6 +69,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Linear: run along the beach."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Uncut Support Gem (lv4)",
+          "tags": [
+            "support"
+          ]
         }
       ]
     },
@@ -298,6 +307,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Linear."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Chaos Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -434,6 +452,15 @@
           "id": "nav",
           "category": "layout",
           "text": "The Flayed Sailor's map piece is usually along the beach wall near the start. The exit is in the direction the pier and boat point; past the caged beasts, keep going the same way."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Gemcutter's Prism",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -614,6 +641,15 @@
           "id": "kaimana",
           "category": "quest",
           "text": "Kaimana is here: turn in the Shark Fin from Whakapanu Island"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the Runes of Aldur encounter (first time only)",
+          "reward": "Greater Jeweller's Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },

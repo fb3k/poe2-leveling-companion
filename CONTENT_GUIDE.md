@@ -63,9 +63,10 @@ The quickest way to fix a built-in act is to copy its file into your content fol
 | `trial` | Ascendancy trial reminders |
 | `vendor` | Shopping reminders |
 | `craft` | Crafting and currency tips |
+| `league` | Guaranteed one-time reward for completing the current league mechanic in a zone (item id `league`). Patch-specific: replace them all when the league mechanic changes. |
 
 ### Tags
-`permanent`, `choice`, `passive`, `spirit`, `resist`, `life`, `mana`, `attribute`, `charm`, `gem`, `support`, `spirit-gem`, `currency`, `unique`, `gear`, `flask`, `bench`. Any other string is allowed too. Only `permanent` changes behaviour: it puts the item in the per-act buff summary. `choice` shows a badge.
+`permanent`, `choice`, `passive`, `spirit`, `resist`, `life`, `mana`, `attribute`, `charm`, `gem`, `support`, `spirit-gem`, `currency`, `rune`, `unique`, `gear`, `flask`, `bench`. Any other string is allowed too. Only `permanent` changes behaviour: it puts the item in the per-act buff summary. `choice` shows a badge.
 
 ### Auto-checking permanent buffs
 When Client.txt reports a buff (`: Name has received +30 to [Spirit|Spirit].`), the app ticks off the nearest unchecked `permanent` item whose `reward` matches. Passive points, spirit, single resists, flat and % life or mana, charm slots, flask recovery and attributes are recognised from the reward text, so most items need nothing extra. For anything else, add `logMatch`: one or more case-insensitive pieces of the log text (markup removed, e.g. `"Elemental Ailment Threshold"`). A permanent item with neither a recognised reward nor `logMatch` (e.g. "Permanent choice") takes any unrecognised buff line in its act.

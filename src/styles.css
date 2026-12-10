@@ -314,6 +314,11 @@ select option {
   background: #5b2f6b;
   color: #ecd2f5;
 }
+.cat-league .cat-badge,
+.cat-badge.cat-league {
+  background: #6b4a1f;
+  color: #f4e2c4;
+}
 .cat-layout .item-text,
 .cat-boss .item-text,
 .cat-optional .item-text {
