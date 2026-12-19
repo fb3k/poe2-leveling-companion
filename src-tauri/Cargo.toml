@@ -1,6 +1,6 @@
 [package]
 name = "poe2-companion"
-version = "0.1.0"
+version = "0.2.0"
 description = "Path of Exile 2 leveling companion"
 authors = ["fb3k"]
 edition = "2024"
