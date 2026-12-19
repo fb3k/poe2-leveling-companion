@@ -1,0 +1,323 @@
+{
+  "id": "act6",
+  "name": "Act 6: The Edge of Oblivion",
+  "short": "A6",
+  "order": 60,
+  "version": "1.0",
+  "sources": [
+    "https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/",
+    "https://pathofexile2guide.com/map/act-6/",
+    "https://raiddex.com/en/path-of-exile-2/guides/act-6",
+    "https://outputlag.com/guides/path-of-exile-2-act-6-secrets-the-beast-dreams-oriana/",
+    "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign",
+    "https://poe2db.tw/us/Act_6"
+  ],
+  "steps": [
+    {
+      "id": "town1",
+      "zone": "All That Remains",
+      "areaIds": [
+        "G6_town"
+      ],
+      "kind": "town",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to The Hooded One, then enter the Corrupted Expanse"
+        }
+      ]
+    },
+    {
+      "id": "expanse",
+      "zone": "Corrupted Expanse",
+      "areaIds": [
+        "G6_1"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "note": "Hub. This route goes Asala, Doryani, Tavakai, but any order works.",
+      "items": [
+        {
+          "id": "dreams",
+          "category": "mandatory",
+          "text": "Take the waypoint and find the entrances to Asala's, Doryani's and Tavakai's Dreams"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Hub zone: all the dreams open from here. The first three can be done in any order, so start with the first entrance you find. Tavakai is often rated the hardest."
+        }
+      ]
+    },
+    {
+      "id": "asala",
+      "zone": "Asala's Dream",
+      "areaIds": [
+        "G6_2"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "asala",
+          "category": "mandatory",
+          "text": "Kill Asala, the Divine Sekhema, open the cocoon and talk to her",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "asala-tip",
+          "category": "boss",
+          "text": "Cap cold res. Get away from the ice walls before they burst and roll the arrow rain."
+        },
+        {
+          "id": "kaladi",
+          "category": "recommended",
+          "text": "Serene Interloper: talk to Kaladi, the Water Priestess, and choose Take Gift",
+          "reward": "Free unique (pick 1)",
+          "tags": [
+            "unique"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Asala is at the Dream of Worship marker, at the far north end from the waypoint. Kaladi is through a waterfall near a checkpoint, off the middle of the map.",
+          "verify": true
+        }
+      ]
+    },
+    {
+      "id": "expanse-2",
+      "zone": "Corrupted Expanse",
+      "areaIds": [
+        "G6_1"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "note": "Back in the hub.",
+      "items": [
+        {
+          "id": "next",
+          "category": "mandatory",
+          "text": "Go to the next dream you haven't cleared"
+        }
+      ]
+    },
+    {
+      "id": "doryani",
+      "zone": "Doryani's Dream",
+      "areaIds": [
+        "G6_3"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "doryani",
+          "category": "mandatory",
+          "text": "Kill Doryani, the Prodigium, open the cocoon and talk to him",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "doryani-tip",
+          "category": "boss",
+          "text": "Lightning first, then fire. Roll the laser and flamethrowers, and keep away from the crystals and pillars."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Doryani is at the Dream of Eternity marker."
+        }
+      ]
+    },
+    {
+      "id": "expanse-3",
+      "zone": "Corrupted Expanse",
+      "areaIds": [
+        "G6_1"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "note": "Back in the hub.",
+      "items": [
+        {
+          "id": "next",
+          "category": "mandatory",
+          "text": "Go to the next dream you haven't cleared"
+        }
+      ]
+    },
+    {
+      "id": "tavakai",
+      "zone": "Tavakai's Dream",
+      "areaIds": [
+        "G6_4"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "tavakai",
+          "category": "mandatory",
+          "text": "Kill Tavakai, the Ngakuramakoi, open the cocoon and talk to him",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "tavakai-tip",
+          "category": "boss",
+          "text": "Mostly physical. Get off the jade before it explodes and roll after his leap lands."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Tavakai is at the Dream of Legacy marker."
+        }
+      ]
+    },
+    {
+      "id": "expanse-4",
+      "zone": "Corrupted Expanse",
+      "areaIds": [
+        "G6_1"
+      ],
+      "level": 61,
+      "waypoint": true,
+      "note": "Return visit: open Oriana's Dream.",
+      "items": [
+        {
+          "id": "hooded",
+          "category": "mandatory",
+          "text": "With all three freed, talk to The Hooded One to open Oriana's Dream"
+        }
+      ]
+    },
+    {
+      "id": "oriana",
+      "zone": "Oriana's Dream",
+      "areaIds": [
+        "G6_5"
+      ],
+      "level": 63,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "oriana",
+          "category": "mandatory",
+          "text": "Kill Oriana, the Fractured in the Church of the Fractured, then use the Book of Specialisation",
+          "reward": "+2 Weapon Set Passive Points",
+          "tags": [
+            "permanent",
+            "passive",
+            "boss"
+          ]
+        },
+        {
+          "id": "oriana-tip",
+          "category": "boss",
+          "text": "Watch the portals she dashes through, stay away from the windows during the shard storm, and roll out of World Splitter."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The way on to the Domain of the Beast is through this zone."
+        }
+      ]
+    },
+    {
+      "id": "domain",
+      "zone": "Domain of the Beast",
+      "areaIds": [
+        "G6_6_1"
+      ],
+      "level": 64,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Find the entrance to the Nexus of Nightmare"
+        },
+        {
+          "id": "essences",
+          "category": "optional",
+          "text": "Break the Essence crystals along the route",
+          "reward": "Essences",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "zone": "Nexus of Nightmare",
+      "areaIds": [
+        "G6_6_2"
+      ],
+      "level": 64,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "beast",
+          "category": "mandatory",
+          "text": "Kill The Beast (final boss, three forms)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "beast-tip",
+          "category": "boss",
+          "text": "Cap all three elemental resistances for forms 2 and 3. Form 1 is mostly physical: dodge the Retreat Beam. Keep moving."
+        },
+        {
+          "id": "strongboxes",
+          "category": "optional",
+          "text": "Open the strongboxes in the arena before the fight",
+          "verify": true
+        },
+        {
+          "id": "loot",
+          "category": "recommended",
+          "text": "Open The Beast's Loot chest, then talk to Doryani to travel to The Ziggurat Refuge"
+        }
+      ]
+    },
+    {
+      "id": "refuge",
+      "zone": "The Ziggurat Refuge",
+      "areaIds": [
+        "G_Endgame_Town"
+      ],
+      "kind": "town",
+      "note": "The campaign ends here. The last 2 points are easy to miss.",
+      "items": [
+        {
+          "id": "doryani",
+          "category": "mandatory",
+          "text": "Talk to Doryani for the last Book of Specialisation and use it",
+          "reward": "+2 Weapon Set Passive Points",
+          "tags": [
+            "permanent",
+            "passive"
+          ],
+          "verify": true
+        },
+        {
+          "id": "asc",
+          "category": "trial",
+          "text": "Ascendancy points 5 to 8 come from harder Trials of the Sekhemas or Trials of Chaos in the endgame",
+          "reward": "+4 Ascendancy Points",
+          "detail": "Third: a level 60+ Djinn Barya (3 floors) or a level 65+ Ultimatum (10 rounds). Fourth: a level 75+ Barya (4 floors) or the Trialmaster."
+        }
+      ]
+    }
+  ]
+}

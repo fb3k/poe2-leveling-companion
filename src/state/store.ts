@@ -4,6 +4,7 @@ import type { ToggleCategory } from "../data/schema";
 import type { ProgressMode } from "../lib/progression";
 import * as timer from "../lib/timer";
 import type { RunTimer } from "../lib/timer";
+import { migrateRun } from "../lib/migrate";
 
 export type HotkeyAction =
   | "next"
@@ -232,7 +233,7 @@ export const useStore = create<PersistedState & Actions>()(
         addDeath: (k) => patchActive((r) => ({ ...r, deaths: { ...r.deaths, [k]: (r.deaths?.[k] ?? 0) + 1 } })),
         importState: (imp) =>
           set((s) => {
-            const runs = Array.isArray(imp.runs) && imp.runs.length ? imp.runs : s.runs;
+            const runs = Array.isArray(imp.runs) && imp.runs.length ? imp.runs.map(migrateRun) : s.runs;
             return {
               settings: imp.settings ? mergeSettings(imp.settings) : s.settings,
               runs,
@@ -250,9 +251,11 @@ export const useStore = create<PersistedState & Actions>()(
         const p = (persisted ?? {}) as Partial<PersistedState>;
         // A timer still running from the last session was stopped by closing the app: its time up to the last
         // periodic commit is kept, and it resumes when the game is played again.
-        const runs = p.runs?.map((r) =>
-          r.timer?.resumedAt != null ? { ...r, timer: { ...r.timer, resumedAt: null, paused: "closed" as const } } : r,
-        );
+        const runs = p.runs
+          ?.map((r) =>
+            r.timer?.resumedAt != null ? { ...r, timer: { ...r.timer, resumedAt: null, paused: "closed" as const } } : r,
+          )
+          .map(migrateRun);
         return { ...current, ...p, ...(runs ? { runs } : {}), settings: mergeSettings(p.settings ?? {}) };
       },
     },

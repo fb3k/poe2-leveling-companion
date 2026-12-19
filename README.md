@@ -1,6 +1,6 @@
 # POE2 Leveling Companion
 
-A small always-on-top overlay that walks you through the Path of Exile 2 campaign zone by zone. It covers Acts 1–4 and all three Interludes (patch 0.5). It reads your `Client.txt` to follow you automatically.
+A small always-on-top overlay that walks you through the Path of Exile 2 campaign zone by zone. It covers all six acts of patch 1.0. It reads your `Client.txt` to follow you automatically.
 
 ## Features
 - **Compact overlay**: the current zone's checklist, the next few zones, and (optionally) the last few zones, so you can flip back to one you just cleared. **Act overview**: every zone in the act, with the current one highlighted. Switch with ☰ or a hotkey.

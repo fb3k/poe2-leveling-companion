@@ -58,9 +58,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Uncut Spirit Gem (lv5)",
+          "reward": "Exalted Orb",
           "tags": [
-            "spirit-gem"
+            "currency"
           ]
         }
       ]
@@ -117,6 +117,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Cross each open area diagonally. The checkpoint marks the real exit from an open area."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Spirit Gem (lv5)",
+          "tags": [
+            "spirit-gem"
+          ]
         }
       ]
     },
@@ -164,9 +173,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Exalted Orb",
+          "reward": "Uncut Support Gem (lv2)",
           "tags": [
-            "currency"
+            "support"
           ]
         }
       ]
@@ -206,6 +215,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hallways: hug a wall and keep moving away from the entrance."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Artificer's Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -254,7 +272,7 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Gemcutter's Prism",
+          "reward": "Exalted Orb",
           "tags": [
             "currency"
           ]
@@ -335,7 +353,7 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Lesser Jeweller's Orb",
+          "reward": "Regal Orb",
           "tags": [
             "currency"
           ]
@@ -419,6 +437,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Head away from the entrance in the direction of the hallway. Hug a wall if needed."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -464,6 +491,15 @@
           "id": "exit",
           "category": "layout",
           "text": "The exit is across from the entrance. Sand turning to red stone means you're close; red brick marks the exit."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Gemcutter's Prism",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -503,6 +539,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Walk forward to a wall, then pick left or right. If you hit the boundary, turn back: the bridge is the other way. After the bridge, hug the outer wall to the exit."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Orb of Alchemy",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -564,6 +609,15 @@
           "id": "nav",
           "category": "layout",
           "text": "A hallway at 90° as you walk in is the right way. If the map boundary is right there, run the other way. After each bridge, hug the outer boundary to the boss."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Lesser Jeweller's Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -602,6 +656,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Linear: three hallways, one per seal. Port back when done."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Unique Item",
+          "tags": [
+            "unique"
+          ]
         }
       ]
     },
@@ -649,9 +712,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Uncut Support Gem (lv2)",
+          "reward": "Chance Shard",
           "tags": [
-            "support"
+            "currency"
           ]
         }
       ]
@@ -694,6 +757,15 @@
           "category": "optional",
           "text": "The Watchful Twins",
           "reward": "Barya + rare loot"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Lesser Rune",
+          "tags": [
+            "rune"
+          ]
         }
       ]
     },
@@ -763,6 +835,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Laid out on a grid. Tor Gul is far from the entrance and waypoint. Bring lightning res."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Gemcutter's Prism",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },

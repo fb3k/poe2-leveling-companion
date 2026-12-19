@@ -1,0 +1,846 @@
+{
+  "id": "act5",
+  "name": "Act 5: Oriath",
+  "short": "A5",
+  "order": 50,
+  "version": "1.0",
+  "sources": [
+    "https://pathofexile.gg/path-of-exile-2-act-5-walkthrough/",
+    "https://pathofexile2guide.com/map/act-5/",
+    "https://exilesbase.com/blog/poe2-act-5-walkthrough",
+    "https://eyesongame.com/path-of-exile-2-1-0-0-act-5-walkthrough-rewards-bosses",
+    "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign",
+    "https://poe2db.tw/us/Act_5"
+  ],
+  "steps": [
+    {
+      "id": "harbour",
+      "zone": "Oriath Harbour",
+      "areaIds": [
+        "G5_1"
+      ],
+      "level": 54,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to The Hooded One, then head inland"
+        },
+        {
+          "id": "cedrus",
+          "category": "mandatory",
+          "text": "Free Cedrus, who is crucified at the city walls, and follow him"
+        },
+        {
+          "id": "odyg",
+          "category": "mandatory",
+          "text": "Kill Odyg, the Watch Sergeant. He blocks the way to The Hideaway.",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "odyg-tip",
+          "category": "boss",
+          "text": "Physical and fire. Roll sideways from the shield charge, get beside or behind him for the flamethrower, and walk around the flame walls."
+        },
+        {
+          "id": "marylene",
+          "category": "optional",
+          "text": "The Fair Marylene: kill the rare Admiral nearby for the key to the locked chest on the moored ship"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Follow the road inland from the harbour to the city walls. If you are circling after Odyg, you have missed The Hideaway door."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Support Gem (lv4)",
+          "tags": [
+            "support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "town1",
+      "zone": "The Hideaway",
+      "areaIds": [
+        "G5_town"
+      ],
+      "kind": "town",
+      "items": [
+        {
+          "id": "talk",
+          "category": "quest",
+          "text": "Talk to Cedrus and The Hooded One, then head out to the Slums of Theopolis"
+        },
+        {
+          "id": "elwynian",
+          "category": "quest",
+          "text": "Talk to Elwynian to start Restoring the Supply before you go to The Cisterns"
+        }
+      ]
+    },
+    {
+      "id": "slums",
+      "zone": "Slums of Theopolis",
+      "areaIds": [
+        "G5_2"
+      ],
+      "level": 54,
+      "waypoint": false,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Find the way down into The Cisterns"
+        },
+        {
+          "id": "ursea",
+          "category": "optional",
+          "text": "Kill Ursea, Matron of the Slumborn",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The only Act 5 zone with no waypoint, so do everything you want here in one trip. The way down to The Cisterns is a ladder or staircase; its position varies."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cisterns",
+      "zone": "The Cisterns",
+      "areaIds": [
+        "G5_3_1"
+      ],
+      "level": 55,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "waterwheel",
+          "category": "mandatory",
+          "text": "Destroy the Roach Nests blocking the Waterwheel, then return to Elwynian in The Hideaway and drink the Mysterious Vial",
+          "reward": "+5% Max Life",
+          "tags": [
+            "permanent",
+            "life"
+          ]
+        },
+        {
+          "id": "vermin",
+          "category": "mandatory",
+          "text": "Kill The Vermin Lord",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "vermin-tip",
+          "category": "boss",
+          "text": "Physical and chaos. It turns slowly, so fight at its sides. Roll out of the rolling slam and the vomit pools."
+        },
+        {
+          "id": "rafe",
+          "category": "optional",
+          "text": "Rafe's Confession: a hidden wall switch near the Slums entrance. Only works after you've talked to Rafe in The Undercroft."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Clear the Roach Nests on this visit: the main route doesn't come back here. The exit leads to the Plaza of Patrons."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Orb of Transmutation",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plaza",
+      "zone": "Plaza of Patrons",
+      "areaIds": [
+        "G5_5"
+      ],
+      "level": 55,
+      "waypoint": true,
+      "note": "First visit: do The Grand Arena, then come back through for the Eternal Pantheon.",
+      "items": [
+        {
+          "id": "veronica",
+          "category": "quest",
+          "text": "Summon Cedrus here to start Dear Veronica before you enter The Grand Arena"
+        },
+        {
+          "id": "exits",
+          "category": "mandatory",
+          "text": "Find the two exits: The Grand Arena (side area) and the Eternal Pantheon (onward)"
+        },
+        {
+          "id": "colossus",
+          "category": "optional",
+          "text": "Kill The Profane Colossus",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The Profane Colossus can sit at the edge of the map and is safe to skip."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Orb of Augmentation",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arena",
+      "zone": "The Grand Arena",
+      "areaIds": [
+        "G5_6"
+      ],
+      "level": 56,
+      "waypoint": true,
+      "note": "Side area with permanent points.",
+      "items": [
+        {
+          "id": "thrax",
+          "category": "mandatory",
+          "text": "Kill Thrax, Cyclops of Trarthus, pick up Veronica and take her to Cedrus or Elwynian in The Hideaway. Right-click the Book of Specialisation.",
+          "reward": "+2 Weapon Set Passive Points",
+          "tags": [
+            "permanent",
+            "passive",
+            "boss"
+          ]
+        },
+        {
+          "id": "thrax-tip",
+          "category": "boss",
+          "text": "Physical and fire: bring fire res. Roll on the red flash and dodge sideways from the ball and chain. It catches fire later in the fight."
+        },
+        {
+          "id": "cassius",
+          "category": "optional",
+          "text": "A Survivor: loot Cassius, the Wounded, who is pinned to a wall"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Dead end off the Plaza of Patrons."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Artificer's Orb",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plaza-2",
+      "zone": "Plaza of Patrons",
+      "areaIds": [
+        "G5_5"
+      ],
+      "level": 55,
+      "waypoint": true,
+      "note": "Return visit: on to the Eternal Pantheon.",
+      "items": [
+        {
+          "id": "pantheon",
+          "category": "mandatory",
+          "text": "Take the exit to the Eternal Pantheon"
+        }
+      ]
+    },
+    {
+      "id": "pantheon",
+      "zone": "Eternal Pantheon",
+      "areaIds": [
+        "G5_7"
+      ],
+      "level": 56,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "innocence",
+          "category": "mandatory",
+          "text": "Find the Temple of Innocence, summon Cedrus and The Hooded One, and talk to Innocence. This opens The Hallowed Tombs."
+        },
+        {
+          "id": "statues",
+          "category": "recommended",
+          "text": "Ring of Statues: raise all 8 staffs to open the chest",
+          "reward": "Bonus chest",
+          "tags": [
+            "gear"
+          ],
+          "detail": "Clicking a statue flips it and both neighbours. Three lowered in a row: click the middle one. Only one lowered: click it, skip the next, click the next two, skip one, then click the last two, going round in one direction."
+        },
+        {
+          "id": "phanos",
+          "category": "optional",
+          "text": "Kill Phanos, Last Disciple of Auria",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "phanos-tip",
+          "category": "boss",
+          "text": "Phanos: fire and physical. Keep moving across the beams and roll the giant fire slam."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Gemcutter's Prism",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tombs",
+      "zone": "The Hallowed Tombs",
+      "areaIds": [
+        "G5_8_1"
+      ],
+      "level": 56,
+      "waypoint": true,
+      "note": "First visit: find the Blighted Crypt.",
+      "items": [
+        {
+          "id": "crypt",
+          "category": "mandatory",
+          "text": "Find the entrance to the Blighted Crypt"
+        },
+        {
+          "id": "caelus",
+          "category": "optional",
+          "text": "Kill Caelus, Blighted Knight",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "caelus-tip",
+          "category": "boss",
+          "text": "Caelus: physical, fire and lightning. Don't stand between him and his swords when he recalls them."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Take the waypoint before the Blighted Crypt detour. The onward exit leads to the Gardens of Cecilia."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Orb of Alchemy",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypt",
+      "zone": "Blighted Crypt",
+      "areaIds": [
+        "G5_8_2"
+      ],
+      "level": 58,
+      "waypoint": true,
+      "note": "Side area with permanent Spirit.",
+      "items": [
+        {
+          "id": "heart",
+          "category": "mandatory",
+          "text": "Summon Elwynian, destroy the Heart of the Blight and kill the Blighted Revulsion, then use the Gemcrust Skull",
+          "reward": "+40 Spirit",
+          "tags": [
+            "permanent",
+            "spirit",
+            "boss"
+          ]
+        },
+        {
+          "id": "heart-tip",
+          "category": "boss",
+          "text": "The Heart doesn't attack. It calls reinforcements and a boss, so kill those first."
+        },
+        {
+          "id": "gem",
+          "category": "quest",
+          "text": "Talk to Elwynian in The Hideaway for her reward",
+          "reward": "Uncut Skill Gem (lv14)",
+          "tags": [
+            "gem"
+          ]
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Dead end off The Hallowed Tombs. It's two levels above the zones around it, so come back later if it's too hard."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Orb of Chance",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tombs-2",
+      "zone": "The Hallowed Tombs",
+      "areaIds": [
+        "G5_8_1"
+      ],
+      "level": 56,
+      "waypoint": true,
+      "note": "Return visit: on to the Gardens of Cecilia.",
+      "items": [
+        {
+          "id": "gardens",
+          "category": "mandatory",
+          "text": "Take the exit to the Gardens of Cecilia"
+        }
+      ]
+    },
+    {
+      "id": "gardens",
+      "zone": "Gardens of Cecilia",
+      "areaIds": [
+        "G5_9"
+      ],
+      "level": 57,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "exit",
+          "category": "mandatory",
+          "text": "Cross to the Fallen Estates. There's no boss here."
+        },
+        {
+          "id": "maze",
+          "category": "optional",
+          "text": "Hedge Maze chests"
+        },
+        {
+          "id": "greenhouse",
+          "category": "optional",
+          "text": "Overgrown Greenhouse: rare monster. Its position varies."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Rune",
+          "tags": [
+            "rune"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estates",
+      "zone": "Fallen Estates",
+      "areaIds": [
+        "G5_10"
+      ],
+      "level": 57,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "gate",
+          "category": "mandatory",
+          "text": "Reach the sealed gate and summon Cedrus and Elwynian to open the Estate of the High Templar"
+        },
+        {
+          "id": "journal",
+          "category": "quest",
+          "text": "Read Valora's journal in the ruined buildings to start Pleasure and Pain"
+        },
+        {
+          "id": "cellar",
+          "category": "optional",
+          "text": "Wine Cellar chest, down a staircase near a checkpoint"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "The Den of Pleasure has one door here and another in The Undercroft. This route uses the second one, so you can do it after meeting Rafe."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Orb of Augmentation",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estate",
+      "zone": "Estate of the High Templar",
+      "areaIds": [
+        "G5_11"
+      ],
+      "level": 58,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "busts",
+          "category": "mandatory",
+          "text": "Find the 4 busts (Voll, Maxarius, Speratus, Gallio) and put them on their plinths in the Dining Hall"
+        },
+        {
+          "id": "siro",
+          "category": "mandatory",
+          "text": "Kill Siro, the Tortured Beast. This opens The Undercroft.",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "siro-tip",
+          "category": "boss",
+          "text": "Physical. After his warcry the next move is a bigger version, so make room. Stay out of the blood pools."
+        },
+        {
+          "id": "orbs",
+          "category": "recommended",
+          "text": "Exhibit of Wealth: click the 5 orbs inside the glass case, not the glass",
+          "reward": "5 currency orbs",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "bust-bug",
+          "category": "quest",
+          "text": "If the Bust of Maxarius won't pick up, leave the zone and come back in"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Two busts are on each floor, marked on the minimap. Maxarius is near tall bookshelves. The plinths are on either side of the Dining Hall fireplace, and the way to The Undercroft opens in the same room."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "undercroft",
+      "zone": "The Undercroft",
+      "areaIds": [
+        "G5_12"
+      ],
+      "level": 58,
+      "waypoint": true,
+      "note": "First visit: find the Den of Pleasure.",
+      "items": [
+        {
+          "id": "rafe",
+          "category": "quest",
+          "text": "Talk to Rafe in the Makeshift Prison to start The Rat Eater (optional)"
+        },
+        {
+          "id": "den",
+          "category": "mandatory",
+          "text": "Find the door to the Den of Pleasure"
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Exits: the Den of Pleasure (side area) and the Cradle of the Nine (onward)."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Orb of Transmutation",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "den",
+      "zone": "Den of Pleasure",
+      "areaIds": [
+        "G5_4"
+      ],
+      "level": 59,
+      "waypoint": true,
+      "note": "Side area with permanent points.",
+      "items": [
+        {
+          "id": "armando",
+          "category": "mandatory",
+          "text": "Kill Armando, the Showman in the Theater of Flesh, then right-click his Book of Specialisation",
+          "reward": "+2 Weapon Set Passive Points",
+          "tags": [
+            "permanent",
+            "passive",
+            "boss"
+          ]
+        },
+        {
+          "id": "armando-tip",
+          "category": "boss",
+          "text": "Physical and fire: bring fire res. Walk out of the Spotlight circle before the fire hit, and don't chase the smoke clones."
+        },
+        {
+          "id": "markers",
+          "category": "recommended",
+          "text": "Armando also drops Rogue's Markers",
+          "reward": "5 Rogue's Markers",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Rune",
+          "tags": [
+            "rune"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "undercroft-2",
+      "zone": "The Undercroft",
+      "areaIds": [
+        "G5_12"
+      ],
+      "level": 58,
+      "waypoint": true,
+      "note": "Return visit: on to the Cradle of the Nine.",
+      "items": [
+        {
+          "id": "cradle",
+          "category": "mandatory",
+          "text": "Take the exit to the Cradle of the Nine"
+        }
+      ]
+    },
+    {
+      "id": "cradle",
+      "zone": "Cradle of the Nine",
+      "areaIds": [
+        "G5_13"
+      ],
+      "level": 59,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "ceremony",
+          "category": "mandatory",
+          "text": "Watch the Choosing Ceremony, reach the sarcophagus and talk to Essie"
+        },
+        {
+          "id": "paulius",
+          "category": "mandatory",
+          "text": "Kill Paulius, Protector of the Nine, then talk to Innocence",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "paulius-tip",
+          "category": "boss",
+          "text": "Physical. Most of his slams can't be blocked. Don't let the barriers box you in."
+        },
+        {
+          "id": "doctrine",
+          "category": "recommended",
+          "text": "Children's Library chest: right-click the Twilight Doctrine for experience",
+          "reward": "Experience",
+          "tags": [
+            "currency"
+          ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Rare Belt",
+          "tags": [
+            "gear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procession",
+      "zone": "The Procession Hall",
+      "areaIds": [
+        "G5_14"
+      ],
+      "level": 59,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "nero",
+          "category": "mandatory",
+          "text": "Kill Nero, Pontifex of Utopia",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "nero-tip",
+          "category": "boss",
+          "text": "Physical, lightning and fire. Walk out of the vacuum orb's pull, leave lit floor sections before they explode, and kill the demons fast. Very high lightning resistance."
+        },
+        {
+          "id": "nav",
+          "category": "layout",
+          "text": "Linear hall. The exit leads to the Noble Terraces."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Rune",
+          "tags": [
+            "rune"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terraces",
+      "zone": "Noble Terraces",
+      "areaIds": [
+        "G5_15"
+      ],
+      "level": 60,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "magnus",
+          "category": "mandatory",
+          "text": "Find the Sea Gate, watch Lumerius' speech and kill Magnus, Gavel of the Saviour",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "gate",
+          "category": "mandatory",
+          "text": "Pull the lever to open the Sea Gate"
+        },
+        {
+          "id": "magnus-tip",
+          "category": "boss",
+          "text": "Cold and physical: bring cold res. Stay off the glowing ground and roll clear of the cyclone."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Greater Orb of Augmentation",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "zone": "Square of the Saviour",
+      "areaIds": [
+        "G5_16"
+      ],
+      "level": 60,
+      "waypoint": true,
+      "items": [
+        {
+          "id": "bureaus",
+          "category": "optional",
+          "text": "Loot the Twilight Bureaus before the fight"
+        },
+        {
+          "id": "lumerius",
+          "category": "mandatory",
+          "text": "Talk to The Hooded One, then kill Lumerius, the Saviour (Act 5 boss)",
+          "tags": [
+            "boss"
+          ]
+        },
+        {
+          "id": "lum-tip",
+          "category": "boss",
+          "text": "Cap lightning res first, then fire. Leave the marked artillery circles. In phase 2, dodge roll the beams and hover slam and get out of the fire and lightning rings."
+        },
+        {
+          "id": "rewards",
+          "category": "quest",
+          "text": "Before moving on, check that you've claimed the Act 5 rewards in The Hideaway: the vial, Veronica's book and Elwynian's gem"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Chaos Orb",
+          "tags": [
+            "currency"
+          ]
+        }
+      ]
+    }
+  ]
+}

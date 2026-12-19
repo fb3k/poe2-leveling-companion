@@ -123,6 +123,15 @@
           "tags": [
             "support"
           ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Orb of Augmentation",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -182,9 +191,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Lesser Ward Rune",
+          "reward": "Orb of Transmutation",
           "tags": [
-            "rune"
+            "currency"
           ]
         }
       ]
@@ -220,6 +229,15 @@
           "id": "town",
           "category": "quest",
           "text": "Waypoint to town: give the girdles to Renly for the Runed Spikes, then talk to Una"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Skill Gem (lv2)",
+          "tags": [
+            "gem"
+          ]
         }
       ]
     },
@@ -312,6 +330,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Clear the outside first (wall at the edge of your light radius), then check the middle. The Tomb and Mausoleum entrances are on opposite sides; take both waypoints."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Regal Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -350,9 +377,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Artificer's Orb",
+          "reward": "Amulet",
           "tags": [
-            "currency"
+            "gear"
           ]
         }
       ]
@@ -388,9 +415,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Regal Orb",
+          "reward": "Lesser Rune",
           "tags": [
-            "currency"
+            "rune"
           ]
         }
       ]
@@ -569,6 +596,15 @@
           "tags": [
             "gem"
           ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Skill Gem (lv4)",
+          "tags": [
+            "gem"
+          ]
         }
       ]
     },
@@ -623,7 +659,7 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Runic Alloy",
+          "reward": "Artificer's Orb",
           "tags": [
             "currency"
           ]

@@ -97,7 +97,7 @@ export const StepSchema = z.object({
 export const ActSchema = z.object({
   id,
   name: z.string().min(1),
-  /** Short label for tabs, e.g. "A1", "I2". */
+  /** Short label for tabs, e.g. "A1". */
   short: z.string().min(1),
   /** Sort order of the act in the route. Leave gaps (10, 20, …) so new acts can be inserted. */
   order: z.number(),
@@ -152,7 +152,7 @@ export function lintActs(acts: Act[]): ContentProblem[] {
           problems.push({ source: act.id, severity: "error", message: `${step.id}: duplicate item id "${item.id}"` });
         itemIds.add(item.id);
       }
-      // Towns are legitimately revisited across acts (e.g. Kingsmarch after the Interludes).
+      // Towns are legitimately revisited across acts (e.g. The Hideaway).
       if (step.kind !== "town") for (const a of step.areaIds) {
         const owner = areaOwners.get(a);
         if (owner && owner !== act.id)

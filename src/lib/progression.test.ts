@@ -95,8 +95,29 @@ describe("bundled content", () => {
   it("parses with no errors", () => {
     expect(problems.filter((p) => p.severity === "error")).toEqual([]);
   });
-  it("includes Acts 1-4 and three Interludes in order", () => {
-    expect(acts.map((a) => a.id)).toEqual(["act1", "act2", "act3", "act4", "interlude1", "interlude2", "interlude3"]);
+  it("includes Acts 1-6 in order", () => {
+    expect(acts.map((a) => a.id)).toEqual(["act1", "act2", "act3", "act4", "act5", "act6"]);
+  });
+  it("has no content warnings", () => {
+    expect(problems).toEqual([]);
+  });
+  it("follows Acts 5 and 6 forward, through side areas, hubs and town trips", () => {
+    const r = buildRoute(acts);
+    const walk = (from: string, ids: string[]) => {
+      let cur = r.findIndex((s) => s.key === from);
+      for (const areaId of ids) {
+        const m = matchArea(r, cur, { areaId }, "forward");
+        expect(m.action, `entering ${areaId} from ${r[cur].key}`).not.toMatch(/suggest|none/);
+        if (m.action === "advance") cur = m.index;
+      }
+      return r[cur].key;
+    };
+    const act5 = ["G5_1", "G5_town", "G5_2", "G5_3_1", "G5_town", "G5_5", "G5_6", "G5_town", "G5_5", "G5_7", "G5_8_1", "G5_8_2", "G5_town", "G5_8_1", "G5_9", "G5_10", "G5_11", "G5_12", "G5_4", "G5_12", "G5_13", "G5_14", "G5_15", "G5_16"];
+    const act6 = ["G6_town", "G6_1", "G6_2", "G6_1", "G6_3", "G6_1", "G6_4", "G6_1", "G6_5", "G6_6_1", "G6_6_2", "G_Endgame_Town"];
+    expect(walk("act4/heart", act5)).toBe("act5/square");
+    expect(walk("act5/square", act6)).toBe("act6/refuge");
+    // Skipping every side area also works.
+    expect(walk("act5/cisterns", ["G5_5", "G5_7", "G5_8_1", "G5_9", "G5_10", "G5_11", "G5_12", "G5_13"])).toBe("act5/cradle");
   });
   it("totals 24 campaign passive points and 100 spirit", () => {
     const rewards = acts.flatMap((a) => a.steps.flatMap((s) => s.items.map((i) => i.reward ?? "")));

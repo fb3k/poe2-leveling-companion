@@ -54,6 +54,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Move away from the entrance. Rootdredge is about halfway through the swamp, with the Hanging Tree across from him. Past the bridges, one far corner has the exit and the other a level 3 support gem."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Support Gem (lv3)",
+          "tags": [
+            "support"
+          ]
         }
       ]
     },
@@ -130,9 +139,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Uncut Support Gem (lv3)",
+          "reward": "Orb of Alchemy",
           "tags": [
-            "support"
+            "currency"
           ]
         }
       ]
@@ -166,9 +175,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Uncut Skill Gem (lv9)",
+          "reward": "Rare Ring",
           "tags": [
-            "gem"
+            "gear"
           ]
         }
       ]
@@ -198,6 +207,15 @@
           "text": "Sebastian Carroway's camp: a vendor with rare boots, possibly with movement speed",
           "tags": [
             "gear"
+          ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
           ]
         }
       ]
@@ -238,6 +256,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Check the overworld map and hug the west or east wall, whichever side the Machinarium is on."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Skill Gem (lv9)",
+          "tags": [
+            "gem"
+          ]
         }
       ]
     },
@@ -322,6 +349,15 @@
           "id": "core",
           "category": "mandatory",
           "text": "Take the Large Soul Core back to the Jungle Ruins"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -438,6 +474,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hug a wall; Ignagduk is usually on the map edge. Low on XP? The event checkpoint respawns several packs: kill, reset, repeat."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Rune",
+          "tags": [
+            "rune"
+          ]
         }
       ]
     },
@@ -515,9 +560,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Medved's Crest of the Circle",
+          "reward": "Uncut Support Gem (lv3)",
           "tags": [
-            "unique"
+            "support"
           ]
         }
       ]
@@ -550,6 +595,15 @@
           "id": "reforge",
           "category": "craft",
           "text": "Reforging Bench: combine 3 unwanted items of the same type to reroll one"
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Unique Item",
+          "tags": [
+            "unique"
+          ]
         }
       ]
     },
@@ -592,6 +646,15 @@
           "id": "nav",
           "category": "layout",
           "text": "You enter an open square. If its exit is to the side, zig-zag back toward the entrance direction; if forward, turn whichever way it allows. Pass the hourglass shape and pick a side: if you reach a quarter of the zone with no boss, cross over. A Y-shaped tile marks the boss."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Vaal Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -676,6 +739,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Follow the roads southeast, then northeast to Viper Napuatzi."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Random or Time-Lost Jewel",
+          "tags": [
+            "gear"
+          ]
         }
       ]
     },
@@ -750,6 +822,15 @@
           "id": "nav",
           "category": "layout",
           "text": "The map splits: run it as a diamond (out, then in). Doryani is directly opposite the entrance."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Vaal Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     }

@@ -74,9 +74,9 @@
           "id": "league",
           "category": "league",
           "text": "Complete the League Mechanic (first time only)",
-          "reward": "Uncut Support Gem (lv4)",
+          "reward": "Exalted Orb",
           "tags": [
-            "support"
+            "currency"
           ]
         }
       ]
@@ -118,6 +118,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Run away from the entrance to reach the exit."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Orb of Alchemy",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -151,6 +160,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hug a wall to Solitary Confinement."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Exalted Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -185,6 +203,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Run along the map edges, Pouncing or Leap Slamming over the gaps, to the boss."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Rune",
+          "tags": [
+            "rune"
+          ]
         }
       ]
     },
@@ -232,6 +259,15 @@
           "id": "nav",
           "category": "layout",
           "text": "The hardest layout in the campaign: hug a wall and keep moving."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Artificer's Orb",
+          "tags": [
+            "currency"
+          ]
         }
       ]
     },
@@ -276,6 +312,15 @@
           "id": "nav",
           "category": "layout",
           "text": "A big ring with an empty middle. Go north first: Diamora is usually north or west, on the inner or outer side."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Magic Charm",
+          "tags": [
+            "charm"
+          ]
         }
       ]
     },
@@ -381,6 +426,16 @@
             "passive",
             "boss"
           ]
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Rune",
+          "tags": [
+            "rune"
+          ],
+          "verify": true
         }
       ]
     },
@@ -396,8 +451,7 @@
         {
           "id": "asc",
           "category": "trial",
-          "text": "Trial of the Ancestors ascendancy arrives in 1.0. The unlock criteria are not known yet.",
-          "verify": true
+          "text": "There's no ascendancy trial here in 1.0. It's planned for a later update."
         }
       ]
     },
@@ -495,6 +549,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Hug a wall."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Support Gem (lv4)",
+          "tags": [
+            "support"
+          ]
         }
       ]
     },
@@ -530,6 +593,15 @@
           "id": "nav",
           "category": "layout",
           "text": "A big spiral: follow the outside and only enter caves when there's no other way. The map piece is in a cave with a checkpoint in front of it."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Support Gem (lv4)",
+          "tags": [
+            "support"
+          ]
         }
       ]
     },
@@ -576,6 +648,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Town, caves, then town; the exit is in the direction the entrance points. At the cliffside checkpoint, ring the bell one way (up or down), then the other bell the opposite way. Reset to that checkpoint and carry on forward."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Skill Gem (lv12)",
+          "tags": [
+            "gem"
+          ]
         }
       ]
     },
@@ -610,6 +691,15 @@
           "id": "nav",
           "category": "layout",
           "text": "Move away from the entrance and hug any wall."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Rare Amulet",
+          "tags": [
+            "gear"
+          ]
         }
       ]
     },
@@ -683,12 +773,21 @@
         {
           "id": "hooded",
           "category": "quest",
-          "text": "Back in Kingsmarch, talk to The Hooded One to start the Interludes"
+          "text": "Watch The Hooded One's healing scene, then talk to him back in Kingsmarch and to Makoru at the docks to sail to Oriath"
         },
         {
           "id": "nav",
           "category": "layout",
           "text": "Linear after the first checkpoint. If you see another checkpoint, go the other way: that side is an event and a dead end."
+        },
+        {
+          "id": "league",
+          "category": "league",
+          "text": "Complete the League Mechanic (first time only)",
+          "reward": "Uncut Spirit Gem (lv12)",
+          "tags": [
+            "spirit-gem"
+          ]
         }
       ]
     }

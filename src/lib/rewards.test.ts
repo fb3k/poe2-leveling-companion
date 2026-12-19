@@ -55,8 +55,24 @@ describe("findRewardItem", () => {
     // Every Act 1 resist is already taken; Act 4 tattoo resists must not match from Act 1.
     expect(findRewardItem(route, at("act1/clearfell"), "+5% to Fire Resistance", none)).toBeNull();
   });
+  it("matches every Act 5 and 6 permanent buff in its own zone", () => {
+    const points = "2 Passive Skill Points";
+    const cases: [string, string, string][] = [
+      ["act5/cisterns", "5% increased maximum Life", "act5/cisterns#waterwheel"],
+      ["act5/arena", points, "act5/arena#thrax"],
+      ["act5/crypt", "+40 to Spirit", "act5/crypt#heart"],
+      ["act5/den", points, "act5/den#armando"],
+      ["act6/oriana", points, "act6/oriana#oriana"],
+      ["act6/refuge", points, "act6/refuge#doryani"],
+    ];
+    const checked = new Set<string>();
+    for (const [zone, log, key] of cases) {
+      expect(findRewardItem(route, at(zone), log, (k) => checked.has(k)), zone).toBe(key);
+      checked.add(key);
+    }
+  });
   it("uses a choice item in the current zone for rewards it can't read", () => {
-    expect(findRewardItem(route, at("interlude2/qimah"), "+3% increased Movement Speed", none)).toBe("interlude2/qimah#pillar");
+    expect(findRewardItem(route, at("act3/crypts"), "30% increased Elemental Ailment Threshold", none)).toBe("act3/crypts#venom");
     expect(findRewardItem(route, at("act1/clearfell"), "+3% increased Movement Speed", none)).toBeNull();
   });
 });
